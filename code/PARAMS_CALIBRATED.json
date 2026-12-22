@@ -1,0 +1,107 @@
+{
+  "_meta": {
+    "schema": "params_calibrated/v1",
+    "problem": "2026C-microgrid",
+    "note": "本文件只登记『非题给』的标定/数值参数。每条必须注明 MODELING_REPORT.md 的出处小节。题给物理参数一律从 PROBLEM_FACTS.json 读，不在此重复。",
+    "policy": "code/params.py 不得出现裸数字字面量：题给量来自 PROBLEM_FACTS.json，标定量来自本文件。"
+  },
+  "unit_constants": {
+    "minutes_per_hour": 60,
+    "hours_per_day": 24,
+    "percent_base": 100,
+    "days_in_2025": 365,
+    "source": "日历与 SI 单位定义，非题给建模参数；登记于此以保证 params.py 无裸数字字面量"
+  },
+  "reserve_margin_kwh": {
+    "attachment1": 900.0,
+    "attachment4": 1200.0,
+    "form": "symmetric_two_sided",
+    "source": "MODELING_REPORT.md §6.2 / §8.2：1 月标定集格搜，合计费用严格 U 形，内点最优",
+    "note": "上下界同时收紧 rho；初值越界时自动放松至 s0"
+  },
+  "flux_regularizer_eps": {
+    "value": 0.0001,
+    "unit": "元/kWh",
+    "source": "MODELING_REPORT.md §5.3：消除 LP 同段同时充放的退化顶点",
+    "note": "目标加 eps*sum(c+u)；实测同时充放段 2218 -> 0，费用相对变化 -1.5e-16"
+  },
+  "water_value_rule": {
+    "kind": "adaptive_eta_times_daily_mean_price",
+    "formula": "lambda_d = ETA * mean(pi_d)",
+    "attachment1_expected": 0.6896,
+    "attachment4_range_expected": [0.484, 0.8361],
+    "source": "MODELING_REPORT.md §6.3 / §0.2 偏离3：自适应规则替代固定标定常数"
+  },
+  "pv_alpha_per_node": {
+    "value": [0.3, 0.55, 0.85, 0.0],
+    "source": "MODELING_REPORT.md §4.3：1 月标定集 0.05 步长格搜，最小化 t>=tau_k 的段级均方误差",
+    "note": "节点 3（18:00）alpha=0 因该节点之后剩余光伏恒为 0"
+  },
+  "pv_self_persistence_days": {
+    "value": 3,
+    "source": "MODELING_REPORT.md §4.3：近 3 日均值持续法，问题2 唯一可用光伏预测",
+    "cold_start": "mean_of_available_prior_days",
+    "cold_start_note": "d=0 无历史，回退附件1 年均典型日；d=1,2 取已有 1~2 天均值。经复现验证：此约定下 α* 与段级 RMSE 同时精确复现 §4.3 表（0.30/0.55/0.85/0.00 与 173.59/173.23/90.00/0.01）；若 d=1,2 也回退典型日则得 α*=[0.65,0.85,0.95,1.0]，与报告矛盾",
+    "alpha_calibration_window_0based": [1, 31],
+    "alpha_window_note": "d=0 为纯回退日不进 α 标定集；该窗口下节点0/1 起剩余光伏 38236.7 kWh 与 §4.3 表一致"
+  },
+  "load_low_type_dow": {
+    "value": [4, 5],
+    "source": "MODELING_REPORT.md §4.2：低负载日恰为 dayofweek in {4,5}",
+    "anchor_dow_2025_01_01": 2,
+    "expected_low_day_count": 104
+  },
+  "tolerances": {
+    "balance_kwh": 1e-06,
+    "soc_kwh": 1e-06,
+    "power_kwh": 1e-06,
+    "nonneg_kwh": 1e-09,
+    "closure_kwh": 1e-06,
+    "eta_ratio": 0.0001,
+    "cost_additive_yuan": 1e-06,
+    "l1_identity_yuan": 1e-08,
+    "carry_kwh": 1e-09,
+    "simultaneous_kwh": 1e-06,
+    "emergency_merge_kwh": 1e-06,
+    "attach1_vs_attach2_kw": 0.001,
+    "eps_cost_rel": 1e-10,
+    "active_kwh": 1e-06,
+    "active_kwh_note": "§9.4 约束活动度判定容差：与界之差 <= 该值即记为该约束活动（贴界）",
+    "source": "MODELING_REPORT.md §10.2 R1-R14 容差列"
+  },
+  "grids": {
+    "rho_sweep_kwh": [0.0, 300.0, 600.0, 900.0, 1200.0, 1600.0, 2000.0, 2600.0, 3200.0, 4000.0],
+    "rho_sweep_kwh_attach4": [0.0, 300.0, 600.0, 900.0, 1200.0, 1500.0, 1800.0, 2400.0, 3200.0],
+    "lambda_sweep": [0.0, 0.4, 0.55, 0.69],
+    "rho_joint_sweep_kwh": [600.0, 900.0, 1200.0, 1500.0, 1800.0, 2400.0],
+    "alpha_grid_step": 0.05,
+    "node_subsets": [[], [2], [2, 3], [1, 2, 3]],
+    "source": "MODELING_REPORT.md §6.2 / §6.3 / §8.2 / §7.5 的实测扫描表；node_subsets 为节点序号（1=6:00,2=12:00,3=18:00）"
+  },
+  "split": {
+    "calibration_day_index_1based": [1, 31],
+    "holdout_day_index_1based": [32, 365],
+    "source": "MODELING_REPORT.md §4.1 / §10.1：时序留出，1 月标定 / 334 天留出"
+  },
+  "expected_anchors": {
+    "q1_cost_yuan": 35126.95,
+    "q1_baseline_nostorage_yuan": 48052.05,
+    "q1_charge_kwh": 20740.67,
+    "q1_discharge_kwh": 16799.94,
+    "q1_n_var": 432,
+    "q1_n_row": 433,
+    "q2_total_yuan": 14034197.8,
+    "q2_emergency_kwh": 205465.6,
+    "q3_total_yuan": 13302890.9,
+    "q3_emergency_kwh": 26981.9,
+    "q4_2_total_yuan": 14656472.1,
+    "q4_2_emergency_kwh": 176607.7,
+    "q4_3_total_yuan": 14078760.4,
+    "q4_3_emergency_kwh": 23266.4,
+    "load_rel_err": 0.0068,
+    "pv_rel_err": 0.0318,
+    "tol_rel_cost": 0.02,
+    "tol_rel_energy": 0.05,
+    "source": "MODELING_REPORT.md §10.3 预期行为区间（超出即报警）"
+  }
+}

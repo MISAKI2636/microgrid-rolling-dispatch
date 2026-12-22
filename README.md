@@ -1,29 +1,22 @@
-# 微网储能的日前计划与日内滚动调度
+# 微网储能与外部电网购电调度
 
-当光伏和负荷偏离预报，电池应先补缺口，还是应该修改剩余时段的购电计划？这是全国大学生数学建模竞赛 C 题的团队实现。我参与建模讨论，主要负责论文表达与图表整理。这里保留调度、预测与回放代码，已验证一天的计划、实时纠偏和日内重算。
+全国大学生数学建模竞赛 C 题团队项目。我参与建模讨论，主要负责论文和图表工作。这里保留团队最终工作目录中的分问代码、调度求解器、回放与参数文件。
 
-## 最小实验
+微网每 10 分钟决策一次。日前计划决定分时购电量，日内节点根据新预报重新安排剩余时段，实时策略再处理实际负荷与光伏偏差。比较不同策略时，要同时计入购电、调整和临时补购，并检查日末储能是否可比。
 
-从仓库根目录运行，建议使用独立的 Python 环境。本次在 Python 3.13.9 下验证，依赖版本范围见 [requirements.txt](requirements.txt)。
+## 从哪里读
 
-```bash
-python -m pip install -r requirements.txt
-python -B demo.py
-```
-
-用 144 个十分钟时段模拟一天，设初始储能为 6,000 kWh，光伏在白天升高，分三个时段定价。示例通过 SciPy 的 HiGHS 求解器计算购电与充放电计划，并检查能量平衡、储能上下限和日末回到初始电量。
-
-将负荷每段增加 10 kWh 后，测试实时补购非负，并在第 36 段结束时重算余下 108 段。本次合成场景的日前成本为 9,871.67 元，节点求解成功，没有触发回退。该数值仅用于核对示例。
-
-## 从单日扩展到全年
-
-| 入口 | 输入与输出 |
+| 环节 | 原文件 |
 |---|---|
-| [lp.py](lp.py) | 电价、每段负荷和光伏电量、初始储能 → 日前计划、实时纠偏、节点优化与分项成本 |
-| [params.py](params.py) | 时段长度、效率、储能边界与补购倍率 |
-| [forecast.py](forecast.py) | 基于历史信息生成预报 |
-| [rollout.py](rollout.py) | `run_year` 接受全年负荷、气象等数据结构、价格矩阵、储备参数和光伏预报，返回逐日统计与分时轨迹 |
+| 题给参数、标定值和附件读取 | [params.py](code/params.py) · [PARAMS_CALIBRATED.json](code/PARAMS_CALIBRATED.json) · [dataio.py](code/dataio.py) |
+| 负荷与光伏预报 | [forecast.py](code/forecast.py) |
+| 日前计划、节点优化和实时规则 | [lp.py](code/lp.py) |
+| 跨时段储能状态与成本回放 | [rollout.py](code/rollout.py) · [common_multi.py](code/common_multi.py) |
+| 四问建模与输出 | [第一问](code/problem1.py) · [第二问](code/problem2.py) · [第三问](code/problem3.py) · [第四问](code/problem4.py) |
+| 可靠性与敏感性 | [约束审计](code/constraint_audit.py) · [敏感性分析](code/sensitivity_analysis.py) |
 
-注意功率与电量的单位。一个时段内的平均功率需要乘以 1/6 小时才能作为该段电量。全年回放依赖比赛附件，未随仓库提供。留存代码与最终提交版本尚未逐项比对，本次没有复算比赛节费比例。
+## 输入与执行条件
 
-[个人复盘](NOTES.md) 和 [合成示例](demo.py) 是整理时补写的材料。第三方依赖和外部数据各自适用原有许可与使用条款。
+原程序使用 NumPy、SciPy、pandas 和 openpyxl。根目录的 [问题参数](PROBLEM_FACTS.json) 与 [表结构统计](DATA_PROFILE.json) 供代码读取。原始 Excel 附件及填报模板需自行放入 `user_data/`，文件名为 `附件1.xlsx` 至 `附件4.xlsx` 和对应的 `result*.xlsx`。交付代码会写入工作簿，应保留原模板副本。
+
+[main.py](code/main.py) 依赖 `_utils/compute_checkpoint.py` 和 `_utils/run_compute.py`。留存目录缺少这两个文件，无法按原命令复现整套检查点流程。分问脚本有各自的入口，后续分问还会读取前序结果。此次未执行比赛数据回放。

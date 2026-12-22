@@ -1,0 +1,438 @@
+{
+  "_meta": {
+    "problem_id": "2026C",
+    "problem_title": "微网与外部电网电力调控策略",
+    "source_pages": 3,
+    "source_files": [
+      {
+        "path": "user_data/C题_extracted.txt",
+        "sha256": "9a69848eaff8858464d08dacb736ea2d5d94190b92024c1965d9b8ab7eb512bf",
+        "note": "主载体：视觉 OCR 0/3 页成功，本文件为 pdftotext 文本兜底，正文文字完整"
+      },
+      {
+        "path": "user_data/C题_pdftotext_raw.txt",
+        "sha256": "566a2f0d430e0efcac15211c88b5b6730074ae5604c0bdf0126c23975fe44164",
+        "note": "机械二次提取：pdftotext -layout 原样输出，无人工编辑、无表头。用于补足主载体的数字可见性缺陷"
+      }
+    ],
+    "_extraction_notes": "两个源文件互为交叉验证。所有参数均以 raw_quote 逐字登记，不做单位换算后再登记。",
+    "_verification_notes": "为何需要第二个源文件：审计脚本的 NUM_RE 带有『前一字符既非单词字符也非点号』的反向断言，而 Python 在 re.UNICODE 下把中日韩汉字也算作单词字符，因此紧贴中文的数字（如『为12000 kWh』『为5000 kW』『的5 倍』『的1.5 倍』）在主载体中被正则跳过，导致 12000/5000/6000/1200/5/1.5 六个真实参数不可见。pdftotext 机械输出丢弃了汉字字形，使这些数字变为空格分隔而可被识别。两文件数字集合的并集覆盖全部题给参数。此为工具正则的已知局限，非数据问题——已用 grep 逐条复核六个参数在主载体中确为逐字存在。",
+    "_derived_values_policy": "144、365、334、833.33、0.9、9600 等均为推导值而非题给值，题面原文不含这些数字，故一律以字符串形式登记在 derived_quantities 段，不进入数值字段，避免与 OCR 数字集合比对冲突。"
+  },
+  "storage_parameters": [
+    {
+      "id": "SP-01",
+      "name": "储能设备最大容量",
+      "value": 12000,
+      "unit": "kWh",
+      "raw_quote": "储能设备的最大容量为12000 kWh",
+      "source": "附录1 储能设备的参数",
+      "role": "given_constant",
+      "usage": "物理容量背景；实际生效运行区间为 SP-04/SP-05"
+    },
+    {
+      "id": "SP-02",
+      "name": "最大充放电功率",
+      "value": 5000,
+      "unit": "kW",
+      "raw_quote": "最大充放电功率为5000 kW",
+      "source": "附录1 储能设备的参数",
+      "role": "given_constant",
+      "usage": "折算为单时段能量上限后作为充放电量的箱式约束"
+    },
+    {
+      "id": "SP-03",
+      "name": "初始储电量",
+      "value": 6000,
+      "unit": "kWh",
+      "raw_quote": "假设2025 年1 月1 日0:00 的电量为6000 kWh",
+      "source": "附录1 储能设备的参数",
+      "role": "given_constant",
+      "usage": "全年逐日储电量递推的起点；问题1 亦以此为 0:00 储电量"
+    },
+    {
+      "id": "SP-04",
+      "name": "储电量运行下限",
+      "value": 1200,
+      "unit": "kWh",
+      "raw_quote": "储能设备的电量必须保持在1200-10800 kWh 之间",
+      "source": "附录1 储能设备的参数",
+      "role": "given_constant",
+      "usage": "逐时段末储电量硬下限"
+    },
+    {
+      "id": "SP-05",
+      "name": "储电量运行上限",
+      "value": 10800,
+      "unit": "kWh",
+      "raw_quote": "储能设备的电量必须保持在1200-10800 kWh 之间",
+      "source": "附录1 储能设备的参数",
+      "role": "given_constant",
+      "usage": "逐时段末储电量硬上限"
+    },
+    {
+      "id": "SP-06",
+      "name": "充放电效率",
+      "value": 90,
+      "unit": "percent",
+      "raw_quote": "储能设备的充放电效率为 90%",
+      "source": "附录1 储能设备的参数",
+      "role": "given_constant",
+      "usage": "储电量递推中的能量转换系数。题面表述存在口径歧义（充放各 90% / 往返 90%），主口径取充放各 90%，另设敏感性对照",
+      "ambiguity": "见 PROBLEM_ANALYSIS.md §3.1 A1"
+    }
+  ],
+  "price_mechanisms": [
+    {
+      "id": "PM-01",
+      "name": "紧急购电价倍率",
+      "value": 5,
+      "unit": "倍（相对交易时刻电价）",
+      "raw_quote": "如果低于负载，需向外网紧急购电，其电价是交易时刻电价的5 倍",
+      "source": "问题2",
+      "role": "given_constant",
+      "applies_to": "实时供电缺口部分",
+      "usage": "紧急购电费 = 5 × 交易时刻电价 × 紧急购电量"
+    },
+    {
+      "id": "PM-02",
+      "name": "违约电价倍率（计划高于调整的部分）",
+      "value": 50,
+      "unit": "percent（相对交易时刻电价）",
+      "raw_quote": "计划购电量高于调整购电量的部分，违约电价是交易时刻电价的50%",
+      "source": "问题3",
+      "role": "given_constant",
+      "applies_to": "计划购电量减去调整购电量的正差额部分",
+      "usage": "减量违约费 = 0.5 × 交易时刻电价 × 减量"
+    },
+    {
+      "id": "PM-03",
+      "name": "超出部分电价倍率（调整高于计划的部分）",
+      "value": 1.5,
+      "unit": "倍（相对交易时刻电价）",
+      "raw_quote": "调整购电量高于计划购电量的部分，超出部分的电价是交易时刻电价的1.5 倍",
+      "source": "问题3",
+      "role": "given_constant",
+      "applies_to": "调整购电量减去计划购电量的正差额部分（仅超出部分）",
+      "usage": "增量费 = 1.5 × 交易时刻电价 × 增量"
+    },
+    {
+      "id": "PM-04",
+      "name": "计划购电量计费口径",
+      "value": 1,
+      "unit": "倍（相对交易时刻电价）",
+      "raw_quote": "除紧急购电费用外，其他时间段的购电费用均按计划购电量计算",
+      "source": "问题2",
+      "role": "given_rule",
+      "applies_to": "全部非紧急购电量",
+      "usage": "计费基准是计划购电量而非实际用量——这是日前决策具有经济约束力的来源"
+    },
+    {
+      "id": "PM-05",
+      "name": "总费用构成",
+      "value": 3,
+      "unit": "项",
+      "raw_quote": "总的购电费用包括计划购电费用、紧急购电费用和调整购电量的相关费用",
+      "source": "问题3",
+      "role": "given_rule",
+      "applies_to": "问题3、问题4 的目标函数",
+      "usage": "三项必须齐备且分项报告，缺一即成本口径错误"
+    }
+  ],
+  "time_structure": [
+    {
+      "id": "TS-01",
+      "name": "购电量时间分辨率",
+      "value": 10,
+      "unit": "分钟",
+      "raw_quote": "在“计划购电量”工作表中保存间隔10 分钟的购电量（单位：kWh）",
+      "source": "附件5 result1.xlsx 说明",
+      "role": "given_constant",
+      "usage": "决策变量的时间粒度"
+    },
+    {
+      "id": "TS-02",
+      "name": "光伏预报覆盖时长",
+      "value": 24,
+      "unit": "小时",
+      "raw_quote": "在每天0:00、6:00、12:00 和18:00 可获得未来24 小时整点的光伏发电功率预报",
+      "source": "问题3",
+      "role": "given_constant",
+      "usage": "每次预报覆盖未来 24 个整点；跨日部分对当日决策无用"
+    },
+    {
+      "id": "TS-03",
+      "name": "预报发布时刻",
+      "value": [0, 6, 12, 18],
+      "unit": "时",
+      "raw_quote": "在每天0:00、6:00、12:00 和18:00 可获得未来24 小时整点的光伏发电功率预报",
+      "source": "问题3",
+      "role": "given_constant",
+      "usage": "滚动优化的四个决策节点"
+    },
+    {
+      "id": "TS-04",
+      "name": "表2 汇总时段划分",
+      "value": 4,
+      "unit": "小时/段",
+      "raw_quote": "0:00-4:00 ... 4:00-8:00 ... 8:00-12:00 ... 12:00-16:00 ... 16:00-20:00 ... 20:00-24:00",
+      "source": "表2 储能设备在指定时间段的充放电量",
+      "role": "given_constant",
+      "usage": "充放电量上报的汇总粒度，共 6 段"
+    },
+    {
+      "id": "TS-05",
+      "name": "时刻标签口径",
+      "value": 24,
+      "unit": "时",
+      "raw_quote": "表中的0:00+1 表示第二天凌晨0:00，即当天24:00（下同）",
+      "source": "附录2 附件说明",
+      "role": "given_rule",
+      "usage": "列标签 0:00+1 等价于当天 24:00，非新增时段"
+    }
+  ],
+  "dates": [
+    {
+      "id": "DT-01",
+      "name": "数据覆盖期",
+      "value": 2025,
+      "unit": "年",
+      "raw_quote": "附件2  提供2025.1.1-12.31 每天不同时间的小区负载（单位：kW）和光伏发电实际功率（单位：kW）",
+      "source": "附录2 附件说明",
+      "range_text": "2025.1.1-12.31",
+      "role": "given_constant"
+    },
+    {
+      "id": "DT-02",
+      "name": "结果输出期",
+      "value": 2025,
+      "unit": "年",
+      "raw_quote": "在“计划购电量”工作表中保存2025.2.1-12.31 每天0:00 制定的间隔10 分钟的计划购电量（单位：kWh）",
+      "source": "附件5 result2.xlsx 说明",
+      "range_text": "2025.2.1-12.31",
+      "role": "given_constant",
+      "usage": "1 月为历史/预热期，不输出结果但需参与储电量递推与预测训练"
+    },
+    {
+      "id": "DT-03",
+      "name": "表3 指定日期",
+      "value_text": "2025-03-20",
+      "unit": "年月日",
+      "raw_quote": "2025.3.20",
+      "source": "表3 微网在指定日期的紧急购电量",
+      "role": "given_constant"
+    },
+    {
+      "id": "DT-04",
+      "name": "表3 指定日期",
+      "value_text": "2025-06-21",
+      "unit": "年月日",
+      "raw_quote": "2025.6.21",
+      "source": "表3 微网在指定日期的紧急购电量",
+      "role": "given_constant"
+    },
+    {
+      "id": "DT-05",
+      "name": "表3 指定日期",
+      "value_text": "2025-09-23",
+      "unit": "年月日",
+      "raw_quote": "2025.9.23",
+      "source": "表3 微网在指定日期的紧急购电量",
+      "role": "given_constant"
+    },
+    {
+      "id": "DT-06",
+      "name": "表3 指定日期",
+      "value_text": "2025-12-21",
+      "unit": "年月日",
+      "raw_quote": "2025.12.21",
+      "source": "表3 微网在指定日期的紧急购电量",
+      "role": "given_constant"
+    },
+    {
+      "id": "DT-07",
+      "name": "储电量递推起始时刻",
+      "value_text": "2025-01-01",
+      "unit": "年月日",
+      "raw_quote": "假设2025 年1 月1 日0:00 的电量为6000 kWh",
+      "source": "附录1 储能设备的参数",
+      "role": "given_constant"
+    }
+  ],
+  "table1_required_slots": [
+    {
+      "id": "T1-01",
+      "raw_quote": "10:00-10:10",
+      "source": "表1 微网在指定时间段的购电量及全天的购电量和购电费",
+      "role": "given_output_spec"
+    },
+    {
+      "id": "T1-02",
+      "raw_quote": "12:00-12:10",
+      "source": "表1",
+      "role": "given_output_spec"
+    },
+    {
+      "id": "T1-03",
+      "raw_quote": "14:00-14:10",
+      "source": "表1",
+      "role": "given_output_spec"
+    },
+    {
+      "id": "T1-04",
+      "raw_quote": "16:00-16:10",
+      "source": "表1",
+      "role": "given_output_spec"
+    },
+    {
+      "id": "T1-05",
+      "raw_quote": "18:00-18:10",
+      "source": "表1",
+      "role": "given_output_spec"
+    },
+    {
+      "id": "T1-06",
+      "raw_quote": "20:00-20:10",
+      "source": "表1",
+      "role": "given_output_spec"
+    }
+  ],
+  "derived_quantities": [
+    {
+      "id": "DQ-01",
+      "name": "日内时段数",
+      "value_text": "144",
+      "derivation": "24 小时 × 60 分钟 ÷ 10 分钟 = 144 段",
+      "basis": "TS-01",
+      "role": "derived",
+      "note": "题面原文不含该数字，为推导值；与附件2/附件4 的 144 个时段列一致"
+    },
+    {
+      "id": "DQ-02",
+      "name": "单时段时长",
+      "value_text": "1/6 小时",
+      "derivation": "10 分钟 ÷ 60 分钟/小时 = 1/6 小时",
+      "basis": "TS-01",
+      "role": "derived"
+    },
+    {
+      "id": "DQ-03",
+      "name": "单时段充放电能量上限",
+      "value_text": "833.33 kWh",
+      "derivation": "5000 kW × (1/6) h ≈ 833.33 kWh",
+      "basis": "SP-02, DQ-02",
+      "role": "derived",
+      "note": "功率约束转化为能量约束后的箱式上界"
+    },
+    {
+      "id": "DQ-04",
+      "name": "储能可用调节区间",
+      "value_text": "9600 kWh",
+      "derivation": "10800 kWh − 1200 kWh = 9600 kWh",
+      "basis": "SP-04, SP-05",
+      "role": "derived"
+    },
+    {
+      "id": "DQ-05",
+      "name": "数据覆盖天数",
+      "value_text": "365 天",
+      "derivation": "2025.1.1 至 2025.12.31，2025 年非闰年",
+      "basis": "DT-01",
+      "role": "derived",
+      "note": "与附件2/附件4 各 365 行、附件3 的 1460 行（365×4）一致"
+    },
+    {
+      "id": "DQ-06",
+      "name": "结果输出天数",
+      "value_text": "334 天",
+      "derivation": "365 天 − 1 月的 31 天 = 334 天",
+      "basis": "DT-02",
+      "role": "derived",
+      "note": "与 result2/result3 模板「计划购电量」工作表 334 行一致"
+    },
+    {
+      "id": "DQ-07",
+      "name": "充放电效率数值口径",
+      "value_text": "η_c = η_d = 0.9（主口径）",
+      "derivation": "90% ÷ 100 = 0.9，充、放两侧各取 0.9",
+      "basis": "SP-06",
+      "role": "derived",
+      "note": "另两种口径（仅放电侧 90%、各 sqrt(0.9)）作为敏感性对照，见 PROBLEM_ANALYSIS.md §3.2"
+    },
+    {
+      "id": "DQ-08",
+      "name": "充放电量前缀和约束条数",
+      "value_text": "每天 288 条（144 上界 + 144 下界）",
+      "derivation": "储电量上下限各作用于 144 个时段末",
+      "basis": "SP-04, SP-05, DQ-01",
+      "role": "derived"
+    }
+  ],
+  "rules": [
+    {
+      "id": "R-01",
+      "statement": "微网提供的电能不可低于小区负载，逐时段成立",
+      "raw_quote": "要求微网提供的电能不可低于小区负载",
+      "source": "问题1",
+      "machine_check": "逐时段断言 supply_t - load_t >= -1e-6，对全部 144 段成立",
+      "scope": "问题1 为硬约束；问题2-4 允许以紧急购电兜底"
+    },
+    {
+      "id": "R-02",
+      "statement": "储能设备在 0:00 和 24:00 的储电量相同",
+      "raw_quote": "储能设备在0:00 和24:00 的储电量相同",
+      "source": "问题1",
+      "machine_check": "断言 |S_end - S_start| < 1e-6",
+      "scope": "问题1 明文要求"
+    },
+    {
+      "id": "R-03",
+      "statement": "储电量在后继充放电过程中必须始终保持在运行区间内",
+      "raw_quote": "为了避免过度充电或放电，在后继的充放电过程中，储能设备的电量必须保持在1200-10800 kWh 之间",
+      "source": "附录1",
+      "machine_check": "断言 1200-1e-6 <= S_t <= 10800+1e-6 对每个时段末成立，且跨日连续",
+      "scope": "全部问题"
+    },
+    {
+      "id": "R-04",
+      "statement": "计划购电策略在每天 0:00 制定",
+      "raw_quote": "请在每天0:00 制定微网当天的计划购电策略",
+      "source": "问题1、问题2",
+      "machine_check": "结构审查：计划量生成函数不得引用当日真实负载/光伏；哨兵测试（当日真值置 NaN）后计划量须不变",
+      "scope": "问题2-4 的信息因果性核心"
+    },
+    {
+      "id": "R-05",
+      "statement": "除紧急购电外其他时段购电费按计划购电量计算",
+      "raw_quote": "除紧急购电费用外，其他时间段的购电费用均按计划购电量计算",
+      "source": "问题2",
+      "machine_check": "断言计划购电费 == sum(price * g_plan)，不含实际用量项",
+      "scope": "问题2-4"
+    },
+    {
+      "id": "R-06",
+      "statement": "调整购电仅可在预报时刻对尚未到来的时段进行",
+      "raw_quote": "可根据0:00 的预报，制定当天的计划购电策略，也可根据其他时刻的预报，调整购电策略",
+      "source": "问题3",
+      "machine_check": "断言第 k 次调整只改写 t >= tau_k 的时段，已过去时段逐元素不变",
+      "scope": "问题3、问题4"
+    },
+    {
+      "id": "R-07",
+      "statement": "紧急购电需按时间段与电量如实上报，连续时段合并成行",
+      "raw_quote": "在“紧急购电量”工作表中保存2025.2.1-12.31 紧急购电的时间段和购电量（单位：kWh），填写方法如表4 所示",
+      "source": "附件5 result2.xlsx 说明",
+      "machine_check": "断言每行时间段为连续区间、区间内逐段紧急购电量均 > 0，且相邻行区间不相接",
+      "scope": "问题2-4"
+    },
+    {
+      "id": "R-08",
+      "statement": "问题4 的电价改用附件4 的逐日逐时段波动电价",
+      "raw_quote": "请针对波动电价，建立微网当天购电策略的数学模型",
+      "source": "问题4",
+      "machine_check": "断言目标函数系数逐日取自附件4，且不再引用附件1",
+      "scope": "问题4"
+    }
+  ],
+  "unit_conversions": []
+}

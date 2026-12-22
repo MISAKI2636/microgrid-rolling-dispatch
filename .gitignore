@@ -25,4 +25,8 @@ runs/
 *.pem
 experiments.md
 .DS_Store
-!validation/summary.csv
+/_tmp/
+/results/
+*.npz
+*.npy
+*.xls
