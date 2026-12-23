@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh"><head><meta charset="utf-8"><style>
+html,body{margin:0;padding:0;width:fit-content;height:fit-content;background:transparent}
+.fig,.fig *{font-family:"Times New Roman","SimSun","Songti SC","Microsoft YaHei",serif;
+  -webkit-font-smoothing:antialiased;box-sizing:border-box;font-style:normal}
+.fig{width:fit-content;height:fit-content;background:transparent;
+  padding:16px 22px;display:flex;align-items:stretch;gap:12px;
+  --edge:#000;--txt:#000}
+.rail{flex:none;width:7px;
+  background-image:repeating-linear-gradient(45deg,#000 0 .6px,transparent .6px 5px)}
+.stack{display:flex;flex-direction:column;gap:13px}
+.band{width:672px;border:1px solid var(--edge);background:#fff}
+.bh{padding:4px 11px;border-bottom:1px solid var(--edge)}
+.bt{font-size:16px;font-weight:700;letter-spacing:.14em;color:var(--txt);line-height:1.4}
+.bb{padding:10px 11px}
+.g4{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:10px;align-items:stretch}
+.g3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;align-items:stretch}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:stretch}
+.n{border:1px solid var(--edge);background:#fff;color:var(--txt);
+  padding:6px 8px;font-size:16px;font-weight:500;line-height:1.36;text-align:center;
+  width:auto;min-width:0;display:flex;flex-direction:column;justify-content:center}
+.n.sup{border:1px dashed var(--edge)}
+.n.focus{border-top:2px solid var(--edge);font-weight:700}
+.k{display:block;font-weight:700}
+</style></head><body>
+<div class="fig" data-mh-palette="mono" data-mh-quality="roadmap-v2">
+  <div class="rail"></div>
+  <div class="stack">
+
+    <div class="band">
+      <div class="bh"><span class="bt" data-mh-role="stage">1　共享线性规划内核</span></div>
+      <div class="bb"><div class="g3">
+        <div class="n focus" data-mh-node="true" data-mh-focus="true" data-mh-row="1"><span class="k">母线不等式</span>购电+光伏+放电−充电 ≥ 负载</div>
+        <div class="n" data-mh-node="true" data-mh-row="1"><span class="k">前缀和消元</span>储电量上下界化为线性不等式</div>
+        <div class="n" data-mh-node="true" data-mh-row="1"><span class="k">通量正则</span>目标加 ε=1e−4 排除同时充放</div>
+      </div></div>
+    </div>
+
+    <div class="band">
+      <div class="bh"><span class="bt" data-mh-role="stage">2　各问增量模块与挂接位置</span></div>
+      <div class="bb"><div class="g4">
+        <div class="n" data-mh-node="true" data-mh-col="1" data-mh-row="2"><span class="k">问题一</span>挂接终端约束<br>首末储电量相等</div>
+        <div class="n" data-mh-node="true" data-mh-col="2" data-mh-row="2"><span class="k">问题二</span>挂接边界与目标<br>双侧裕度 ρ、终值水价</div>
+        <div class="n" data-mh-node="true" data-mh-col="3" data-mh-row="2"><span class="k">问题三</span>挂接变量与目标<br>调整量分解、紧急购电</div>
+        <div class="n" data-mh-node="true" data-mh-col="4" data-mh-row="2"><span class="k">问题四</span>仅替换价格参数<br>二、三问结构不变</div>
+      </div></div>
+    </div>
+
+    <div class="band">
+      <div class="bh"><span class="bt" data-mh-role="stage">3　增量模块的实现要点</span></div>
+      <div class="bb"><div class="g4">
+        <div class="n sup" data-mh-node="true" data-mh-col="1" data-mh-row="3">日周期闭合<br>单日独立求解</div>
+        <div class="n sup" data-mh-node="true" data-mh-col="2" data-mh-row="3">跨日状态传递<br>水价取效率乘均价</div>
+        <div class="n sup" data-mh-node="true" data-mh-col="3" data-mh-row="3">增购计 1.5 倍价<br>减购退 0.5 倍价</div>
+        <div class="n sup" data-mh-node="true" data-mh-col="4" data-mh-row="3">波动价逐日输入<br>水价随之自动更新</div>
+      </div></div>
+    </div>
+
+    <div class="band">
+      <div class="bh"><span class="bt" data-mh-role="stage">4　实时执行与结算</span></div>
+      <div class="bb"><div class="g3">
+        <div class="n" data-mh-node="true" data-mh-row="4"><span class="k">滚动重优化</span>四节点改写未来时段</div>
+        <div class="n" data-mh-node="true" data-mh-row="4"><span class="k">电池优先补偿</span>受功率与储量双重限幅</div>
+        <div class="n" data-mh-node="true" data-mh-row="4"><span class="k">紧急购电变量</span>残余缺口按 5 倍价计费</div>
+      </div></div>
+    </div>
+
+    <div class="band">
+      <div class="bh"><span class="bt" data-mh-role="stage">5　输出与一致性校核</span></div>
+      <div class="bb"><div class="g2">
+        <div class="n" data-mh-node="true" data-mh-role="output" data-mh-row="5"><span class="k">调控方案与成本</span>购电、充放电时序与分项费用</div>
+        <div class="n sup" data-mh-node="true" data-mh-role="validation" data-mh-row="5"><span class="k">可行性校核</span>母线残差、储量越界与同时充放判定</div>
+      </div></div>
+    </div>
+
+  </div>
+</div>
+</body></html>

@@ -1,0 +1,71 @@
+% purpose: 读者应能读出问题一单时段 (c_t,u_t) 投影的可行域形状，以及最优解为何落在 c_t=0 的顶点
+% topology: geometry（坐标本身就是约束几何，非流程框图）
+% style_family: U1 可行域；annotation_policy: minimal；result_policy: symbolic
+% print_mode: grayscale（mono 口径：纯黑白，区域用斜线图案，不使用任何彩色）
+% MH-TIKZ-ABSOLUTE-OK: 坐标即约束交点的真实几何位置，来自 MODELING_REPORT §5.1-§5.3
+\documentclass[border=4pt]{standalone}
+\usepackage{ctex}
+\usepackage{amsmath}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,patterns,intersections}
+% 下标随正文缩到 6pt 以下会低于可读下限，这里把 \small 档的角标尺寸抬到 8.5pt
+\DeclareMathSizes{9.03374}{9.03374}{8.5}{8.5}
+
+\begin{document}
+% 画布单位 = 1.973 cm/格（标称 cm 坐标 × 1.973，使原生宽度=论文插入宽度，标签保持 9pt）；\bar E 取 4.6cm，两轴同尺度，储电量约束斜率 \eta^2=0.81 与正文一致
+\adjustbox{max width=\textwidth}{%
+\begin{tikzpicture}[x=1.973cm,y=1.973cm,
+  ax/.style={-{Stealth[length=5pt]},line width=.5pt,black},
+  cut/.style={line width=1pt,black},
+  soc/.style={line width=.7pt,black,dash pattern=on 3.5pt off 2pt},
+  lim/.style={line width=.7pt,black,dash pattern=on 5pt off 2pt on 1pt off 2pt},
+  tag/.style={inner sep=1.5pt,font=\small},
+  onfig/.style={inner sep=1.5pt,font=\small,fill=white,text=black},
+  arw/.style={-{Stealth[length=5pt]},line width=.9pt,black}]
+
+% ---- 可行域：储电量上下界与单段充放电量上限围成的六边形（域内文字一律加白底）----
+\fill[pattern=north east lines,pattern color=black]
+  (0,0) -- (2.556,0) -- (4.6,1.656) -- (4.6,4.6) -- (1.420,4.6) -- (0,3.45) -- cycle;
+\draw[line width=.7pt,black]
+  (0,0) -- (2.556,0) -- (4.6,1.656) -- (4.6,4.6) -- (1.420,4.6) -- (0,3.45) -- cycle;
+
+% ---- 约束线：三种线型分别承担三类约束，不依赖颜色区分 ----
+\draw[soc] (-0.15,3.3285) -- (1.62,4.7622);          % 储电量下界 u=0.81c+3.45
+\draw[soc] (2.370,-0.15) -- (4.85,1.8585);           % 储电量上界 u=0.81c-2.07
+\draw[lim] (-0.15,4.6) -- (4.85,4.6);                % 单段上限 u=\bar E
+\draw[lim] (4.6,-0.15) -- (4.6,4.85);                % 单段上限 c=\bar E
+\draw[cut] (0,1.38) -- (3.45,4.83);                  % 供需平衡：g_t=0 的成本折线
+
+% ---- 坐标轴 ----
+\draw[ax] (0,0) -- (5.35,0);
+\draw[ax] (0,0) -- (0,5.35);
+\node[tag] at (5.32,0.32) {$c_t$};
+\node[tag] at (-0.35,5.35) {$u_t$};
+\node[tag] at (-0.28,-0.28) {$O$};
+\node[tag] at (4.60,-0.30) {$\bar E$};
+\node[tag] at (-0.35,4.60) {$\bar E$};
+
+% ---- 约束名紧贴各自线端；单段上限用短引线指到 c=\bar E 那条线 ----
+\node[tag] at (4.00,5.15) {供需平衡};
+\node[tag] at (1.30,5.15) {储电下界};
+\node[tag] at (5.75,1.50) {储电上界};
+\node[tag] at (5.75,4.20) {单段上限};
+\draw[line width=.4pt] (4.62,4.20) -- (5.00,4.20);
+
+% ---- 域内语义：可行域，以及成本折线两侧的购电状态 ----
+\node[onfig] at (3.30,2.55) {可行域};
+\node[onfig] at (1.20,3.55) {$g_t=0$};
+\node[onfig] at (2.10,1.35) {$g_t>0$};
+
+% ---- 目标下降方向：折线两侧方向不同，共同把最优解推向 c_t=0 ----
+\draw[arw] (2.75,4.45) -- (2.15,3.85)
+  node[midway,above left,inner sep=1pt,font=\small,fill=white]{下降方向};
+\draw[arw] (3.30,1.00) -- (2.70,1.60);
+
+% ---- 最优顶点 ----
+\fill[black] (0,1.38) circle (1.6pt);
+\draw[line width=.5pt] (0.10,1.30) -- (1.30,0.62);
+\node[onfig,anchor=west] at (1.40,0.55) {最优顶点 $c^{\ast}_t=0$};
+\end{tikzpicture}
+}%
+\end{document}

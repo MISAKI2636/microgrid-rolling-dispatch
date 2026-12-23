@@ -1,0 +1,751 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2048" height="2048" viewBox="0 0 1024 1024" content="&lt;mxfile host=&quot;app.diagrams.net&quot; agent=&quot;Codex&quot; version=&quot;26.0.0&quot;&gt;
+  &lt;diagram id=&quot;figure-2-editable&quot; name=&quot;图2 模型体系架构（按原图重绘）&quot;&gt;
+    &lt;mxGraphModel dx=&quot;1024&quot; dy=&quot;1024&quot; grid=&quot;0&quot; gridSize=&quot;10&quot; guides=&quot;1&quot; tooltips=&quot;1&quot; connect=&quot;1&quot; arrows=&quot;1&quot; fold=&quot;1&quot; page=&quot;1&quot; pageScale=&quot;1&quot; pageWidth=&quot;1024&quot; pageHeight=&quot;1024&quot; math=&quot;0&quot; shadow=&quot;0&quot; background=&quot;#FFFFFF&quot; adaptiveColors=&quot;none&quot;&gt;
+      &lt;root&gt;
+        &lt;mxCell id=&quot;0&quot; /&gt;
+        &lt;mxCell id=&quot;1&quot; parent=&quot;0&quot; /&gt;
+        &lt;mxCell id=&quot;element-1&quot; value=&quot;&quot; style=&quot;rounded=0;absoluteArcSize=1;arcSize=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=none;strokeWidth=0;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;0&quot; y=&quot;0&quot; width=&quot;1024&quot; height=&quot;1024&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;attachment-1&quot; value=&quot;&quot; style=&quot;group;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;35.0&quot; y=&quot;16.0&quot; width=&quot;229.0&quot; height=&quot;111.0&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-3&quot; value=&quot;&quot; style=&quot;rounded=1;absoluteArcSize=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FAFDFC;strokeColor=#087D70;strokeWidth=1.5;&quot; vertex=&quot;1&quot; parent=&quot;attachment-1&quot;&gt;
+          &lt;mxGeometry x=&quot;0.0&quot; y=&quot;0.0&quot; width=&quot;229&quot; height=&quot;111&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-4&quot; value=&quot;&amp;lt;div style=&amp;quot;white-space:nowrap;font-family:Microsoft YaHei;font-size:18.5px;font-weight:600;font-style:normal;line-height:1.2;&amp;quot;&amp;gt;1. 附件1：典型日数据&amp;lt;/div&amp;gt;&quot; style=&quot;text;html=1;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;spacingTop=0;fontColor=#087D70;fontFamily=Microsoft YaHei;fontSize=18.5;fontStyle=1;strokeColor=none;fillColor=none;&quot; vertex=&quot;1&quot; parent=&quot;attachment-1&quot;&gt;
+          &lt;mxGeometry x=&quot;11.0&quot; y=&quot;6.370000000000001&quot; width=&quot;189.5&quot; height=&quot;22.2&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-5&quot; value=&quot;&amp;lt;div style=&amp;quot;white-space:nowrap;font-family:Microsoft YaHei;font-size:18px;font-weight:400;font-style:normal;line-height:1.2;&amp;quot;&amp;gt;2. 负载&amp;lt;/div&amp;gt;&quot; style=&quot;text;html=1;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;spacingTop=0;fontColor=#111111;fontFamily=Microsoft YaHei;fontSize=18;fontStyle=0;strokeColor=none;fillColor=none;&quot; vertex=&quot;1&quot; parent=&quot;attachment-1&quot;&gt;
+          &lt;mxGeometry x=&quot;12.0&quot; y=&quot;31.36&quot; width=&quot;64.25&quot; height=&quot;21.599999999999998&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-6&quot; value=&quot;&amp;lt;div style=&amp;quot;white-space:nowrap;font-family:Cambria;font-size:20px;line-height:1.2&amp;quot;&amp;gt;&amp;lt;i&amp;gt;L&amp;lt;/i&amp;gt;&amp;lt;sub style=&amp;quot;font-size:62%&amp;quot;&amp;gt;t&amp;lt;/sub&amp;gt;、&amp;lt;/div&amp;gt;&quot; style=&quot;text;html=1;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;fontColor=#111111;fontFamily=Cambria;fontSize=20;strokeColor=none;fillColor=none;&quot; vertex=&quot;1&quot; parent=&quot;attachment-1&quot;&gt;
+          &lt;mxGeometry x=&quot;77.0&quot; y=&quot;29.0&quot; width=&quot;38.875&quot; height=&quot;32.0&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-7&quot; value=&quot;&amp;lt;div style=&amp;quot;white-space:nowrap;font-family:Microsoft YaHei;font-size:18px;font-weight:400;font-style:normal;line-height:1.2;&amp;quot;&amp;gt;3. 电网&amp;lt;/div&amp;gt;&quot; style=&quot;text;html=1;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;spacingTop=0;fontColor=#111111;fontFamily=Microsoft YaHei;fontSize=18;fontStyle=0;strokeColor=none;fillColor=none;&quot; vertex=&quot;1&quot; parent=&quot;attachment-1&quot;&gt;
+          &lt;mxGeometry x=&quot;12.0&quot; y=&quot;55.36&quot; width=&quot;64.25&quot; height=&quot;21.599999999999998&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-8&quot; value=&quot;&amp;lt;div style=&amp;quot;white-space:nowrap;font-family:Cambria;font-size:20px;line-height:1.2&amp;quot;&amp;gt;&amp;lt;i&amp;gt;P&amp;lt;/i&amp;gt;&amp;lt;sub style=&amp;quot;font-size:62%&amp;quot;&amp;gt;t&amp;lt;/sub&amp;gt;、&amp;lt;/div&amp;gt;&quot; style=&quot;text;html=1;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;fontColor=#111111;fontFamily=Cambria;fontSize=20;strokeColor=none;fillColor=none;&quot; vertex=&quot;1&quot; parent=&quot;attachment-1&quot;&gt;
+          &lt;mxGeometry x=&quot;77.0&quot; y=&quot;53.0&quot; width=&quot;39.5&quot; height=&quot;32.0&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-9&quot; value=&quot;&amp;lt;div style=&amp;quot;white-space:nowrap;font-family:Microsoft YaHei;font-size:18px;font-weight:400;font-style:normal;line-height:1.2;&amp;quot;&amp;gt;4. 电价&amp;lt;/div&amp;gt;&quot; style=&quot;text;html=1;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;spacingTop=0;fontColor=#111111;fontFamily=Microsoft YaHei;fontSize=18;fontStyle=0;strokeColor=none;fillColor=none;&quot; vertex=&quot;1&quot; parent=&quot;attachment-1&quot;&gt;
+          &lt;mxGeometry x=&quot;12.0&quot; y=&quot;79.36&quot; width=&quot;64.25&quot; height=&quot;21.599999999999998&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-10&quot; value=&quot;&amp;lt;div style=&amp;quot;white-space:nowrap;font-family:Cambria;font-size:20px;line-height:1.2&amp;quot;&amp;gt;&amp;lt;i&amp;gt;π&amp;lt;/i&amp;gt;&amp;lt;sub style=&amp;quot;font-size:62%&amp;quot;&amp;gt;t&amp;lt;/sub&amp;gt;&amp;lt;/div&amp;gt;&quot; style=&quot;text;html=1;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;fontColor=#111111;fontFamily=Cambria;fontSize=20;strokeColor=none;fillColor=none;&quot; vertex=&quot;1&quot; parent=&quot;attachment-1&quot;&gt;
+          &lt;mxGeometry x=&quot;77.0&quot; y=&quot;77.0&quot; width=&quot;26.875&quot; height=&quot;32.0&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;attachment-2&quot; value=&quot;&quot; style=&quot;group;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;35.0&quot; y=&quot;147.0&quot; width=&quot;229.0&quot; height=&quot;89.0&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-12&quot; value=&quot;&quot; style=&quot;rounded=1;absoluteArcSize=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FAFDFC;strokeColor=#087D70;strokeWidth=1.5;&quot; vertex=&quot;1&quot; parent=&quot;attachment-2&quot;&gt;
+          &lt;mxGeometry x=&quot;0.0&quot; y=&quot;0.0&quot; width=&quot;229&quot; height=&quot;89&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-13&quot; value=&quot;&amp;lt;div style=&amp;quot;white-space:nowrap;font-family:Microsoft YaHei;font-size:17.8px;font-weight:600;font-style:normal;line-height:1.2;&amp;quot;&amp;gt;1. 附件2：全年实测数据&amp;lt;/div&amp;gt;&quot; style=&quot;text;html=1;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;spacingTop=0;fontColor=#087D70;fontFamily=Microsoft YaHei;fontSize=17.8;fontStyle=1;strokeColor=none;fillColor=none;&quot; vertex=&quot;1&quot; parent=&quot;attachment-2&quot;&gt;
+          &lt;mxGeometry x=&quot;11.0&quot; y=&quot;6.3559999999999945&quot; width=&quot;200.125&quot; height=&quot;21.36&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-14&quot; value=&quot;&amp;lt;div style=&amp;quot;white-space:nowrap;font-family:Microsoft YaHei;font-size:18px;font-weight:400;font-style:normal;line-height:1.2;&amp;quot;&amp;gt;2. 365 天 × 144 段，&amp;lt;/div&amp;gt;&quot; style=&quot;text;html=1;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;spacingTop=0;fontColor=#111111;fontFamily=Microsoft YaHei;fontSize=18;fontStyle=0;strokeColor=none;fillColor=none;&quot; vertex=&quot;1&quot; parent=&quot;attachment-2&quot;&gt;
+          &lt;mxGeometry x=&quot;12.0&quot; y=&quot;33.360000000000014&quot; width=&quot;180.125&quot; height=&quot;21.599999999999998&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-15&quot; value=&quot;&amp;lt;div style=&amp;quot;white-space:nowrap;font-family:Microsoft YaHei;font-size:18px;font-weight:400;font-style:normal;line-height:1.2;&amp;quot;&amp;gt;3. 负载与电网&amp;lt;/div&amp;gt;&quot; style=&quot;text;html=1;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;spacingTop=0;fontColor=#111111;fontFamily=Microsoft YaHei;fontSize=18;fontStyle=0;strokeColor=none;fillColor=none;&quot; vertex=&quot;1&quot; parent=&quot;attachment-2&quot;&gt;
+          &lt;mxGeometry x=&quot;12.0&quot; y=&quot;58.360000000000014&quot; width=&quot;118.25&quot; height=&quot;21.599999999999998&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;attachment-3&quot; value=&quot;&quot; style=&quot;group;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;35.0&quot; y=&quot;256.0&quot; width=&quot;229.0&quot; height=&quot;90.0&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-17&quot; value=&quot;&quot; style=&quot;rounded=1;absoluteArcSize=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FAFDFC;strokeColor=#087D70;strokeWidth=1.5;&quot; vertex=&quot;1&quot; parent=&quot;attachment-3&quot;&gt;
+          &lt;mxGeometry x=&quot;0.0&quot; y=&quot;0.0&quot; width=&quot;229&quot; height=&quot;90&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-18&quot; value=&quot;&amp;lt;div style=&amp;quot;white-space:nowrap;font-family:Microsoft YaHei;font-size:18.5px;font-weight:600;font-style:normal;line-height:1.2;&amp;quot;&amp;gt;1. 附件3：电网预报&amp;lt;/div&amp;gt;&quot; style=&quot;text;html=1;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;spacingTop=0;fontColor=#087D70;fontFamily=Microsoft YaHei;fontSize=18.5;fontStyle=1;strokeColor=none;fillColor=none;&quot; vertex=&quot;1&quot; parent=&quot;attachment-3&quot;&gt;
+          &lt;mxGeometry x=&quot;11.0&quot; y=&quot;6.3700000000000045&quot; width=&quot;171.0&quot; height=&quot;22.2&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-19&quot; value=&quot;&amp;lt;div style=&amp;quot;white-space:nowrap;font-family:Microsoft YaHei;font-size:14.3px;font-weight:400;font-style:normal;line-height:1.2;&amp;quot;&amp;gt;2. 0:00、6:00、12:00、18:00&amp;lt;/div&amp;gt;&quot; style=&quot;text;html=1;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;spacingTop=0;fontColor=#111111;fontFamily=Microsoft YaHei;fontSize=14.3;fontStyle=0;strokeColor=none;fillColor=none;&quot; vertex=&quot;1&quot; parent=&quot;attachment-3&quot;&gt;
+          &lt;mxGeometry x=&quot;11.0&quot; y=&quot;35.286&quot; width=&quot;197.5&quot; height=&quot;17.16&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-20&quot; value=&quot;&amp;lt;div style=&amp;quot;white-space:nowrap;font-family:Microsoft YaHei;font-size:18px;font-weight:400;font-style:normal;line-height:1.2;&amp;quot;&amp;gt;3. 未来 24 小时预报&amp;lt;/div&amp;gt;&quot; style=&quot;text;html=1;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;spacingTop=0;fontColor=#111111;fontFamily=Microsoft YaHei;fontSize=18;fontStyle=0;strokeColor=none;fillColor=none;&quot; vertex=&quot;1&quot; parent=&quot;attachment-3&quot;&gt;
+          &lt;mxGeometry x=&quot;12.0&quot; y=&quot;59.360000000000014&quot; width=&quot;168.0&quot; height=&quot;21.599999999999998&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;attachment-4&quot; value=&quot;&quot; style=&quot;group;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;35.0&quot; y=&quot;368.0&quot; width=&quot;229.0&quot; height=&quot;87.0&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-22&quot; value=&quot;&quot; style=&quot;rounded=1;absoluteArcSize=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FAFDFC;strokeColor=#087D70;strokeWidth=1.5;&quot; vertex=&quot;1&quot; parent=&quot;attachment-4&quot;&gt;
+          &lt;mxGeometry x=&quot;0.0&quot; y=&quot;0.0&quot; width=&quot;229&quot; height=&quot;87&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-23&quot; value=&quot;&amp;lt;div style=&amp;quot;white-space:nowrap;font-family:Microsoft YaHei;font-size:18.5px;font-weight:600;font-style:normal;line-height:1.2;&amp;quot;&amp;gt;1. 附件4：波动电价&amp;lt;/div&amp;gt;&quot; style=&quot;text;html=1;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;spacingTop=0;fontColor=#087D70;fontFamily=Microsoft YaHei;fontSize=18.5;fontStyle=1;strokeColor=none;fillColor=none;&quot; vertex=&quot;1&quot; parent=&quot;attachment-4&quot;&gt;
+          &lt;mxGeometry x=&quot;11.0&quot; y=&quot;6.3700000000000045&quot; width=&quot;171.0&quot; height=&quot;22.2&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-24&quot; value=&quot;&amp;lt;div style=&amp;quot;white-space:nowrap;font-family:Microsoft YaHei;font-size:18px;font-weight:400;font-style:normal;line-height:1.2;&amp;quot;&amp;gt;2. 365 天 × 144 段&amp;lt;/div&amp;gt;&quot; style=&quot;text;html=1;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;spacingTop=0;fontColor=#111111;fontFamily=Microsoft YaHei;fontSize=18;fontStyle=0;strokeColor=none;fillColor=none;&quot; vertex=&quot;1&quot; parent=&quot;attachment-4&quot;&gt;
+          &lt;mxGeometry x=&quot;12.0&quot; y=&quot;32.360000000000014&quot; width=&quot;162.125&quot; height=&quot;21.599999999999998&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-25&quot; value=&quot;&amp;lt;div style=&amp;quot;white-space:nowrap;font-family:Microsoft YaHei;font-size:18px;font-weight:400;font-style:normal;line-height:1.2;&amp;quot;&amp;gt;3. 逐日逐段电价&amp;lt;/div&amp;gt;&quot; style=&quot;text;html=1;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;spacingTop=0;fontColor=#111111;fontFamily=Microsoft YaHei;fontSize=18;fontStyle=0;strokeColor=none;fillColor=none;&quot; vertex=&quot;1&quot; parent=&quot;attachment-4&quot;&gt;
+          &lt;mxGeometry x=&quot;12.0&quot; y=&quot;57.360000000000014&quot; width=&quot;136.25&quot; height=&quot;21.599999999999998&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;storage-parameters&quot; value=&quot;&quot; style=&quot;group;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;35.0&quot; y=&quot;474.0&quot; width=&quot;229.0&quot; height=&quot;68.0&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-27&quot; value=&quot;&quot; style=&quot;rounded=1;absoluteArcSize=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#666666;strokeWidth=1.3;&quot; vertex=&quot;1&quot; parent=&quot;storage-parameters&quot;&gt;
+          &lt;mxGeometry x=&quot;0.0&quot; y=&quot;0.0&quot; width=&quot;229&quot; height=&quot;68&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-28&quot; value=&quot;&amp;lt;div style=&amp;quot;white-space:nowrap;font-family:Microsoft YaHei;font-size:18.5px;font-weight:600;font-style:normal;line-height:1.2;&amp;quot;&amp;gt;储能参数与模型口径&amp;lt;/div&amp;gt;&quot; style=&quot;text;html=1;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;spacingTop=0;fontColor=#111111;fontFamily=Microsoft YaHei;fontSize=18.5;fontStyle=1;strokeColor=none;fillColor=none;&quot; vertex=&quot;1&quot; parent=&quot;storage-parameters&quot;&gt;
+          &lt;mxGeometry x=&quot;31.25&quot; y=&quot;7.3700000000000045&quot; width=&quot;174.5&quot; height=&quot;22.2&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-29&quot; value=&quot;&amp;lt;div style=&amp;quot;white-space:nowrap;font-family:Cambria;font-size:18.2px;line-height:1.2&amp;quot;&amp;gt;&amp;lt;i&amp;gt;η&amp;lt;/i&amp;gt;, &amp;lt;i&amp;gt;S&amp;lt;/i&amp;gt;&amp;lt;sub style=&amp;quot;font-size:62%&amp;quot;&amp;gt;min&amp;lt;/sub&amp;gt;, &amp;lt;i&amp;gt;S&amp;lt;/i&amp;gt;&amp;lt;sub style=&amp;quot;font-size:62%&amp;quot;&amp;gt;max&amp;lt;/sub&amp;gt;, &amp;lt;i&amp;gt;S&amp;lt;/i&amp;gt;&amp;lt;sub style=&amp;quot;font-size:62%&amp;quot;&amp;gt;0&amp;lt;/sub&amp;gt;, &amp;lt;i&amp;gt;Ē&amp;lt;/i&amp;gt;, &amp;lt;i&amp;gt;ρ&amp;lt;/i&amp;gt;, &amp;lt;i&amp;gt;λ&amp;lt;/i&amp;gt;&amp;lt;/div&amp;gt;&quot; style=&quot;text;html=1;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;fontColor=#111111;fontFamily=Cambria;fontSize=18.2;strokeColor=none;fillColor=none;&quot; vertex=&quot;1&quot; parent=&quot;storage-parameters&quot;&gt;
+          &lt;mxGeometry x=&quot;34.75&quot; y=&quot;36.0&quot; width=&quot;169.5&quot; height=&quot;29.12&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;time-and-forecast-preparation&quot; value=&quot;&quot; style=&quot;group;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;12.0&quot; y=&quot;582.0&quot; width=&quot;418.0&quot; height=&quot;143.0&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-31&quot; value=&quot;&quot; style=&quot;rounded=1;absoluteArcSize=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FAFDFC;strokeColor=#087D70;strokeWidth=1.5;&quot; vertex=&quot;1&quot; parent=&quot;time-and-forecast-preparation&quot;&gt;
+          &lt;mxGeometry x=&quot;0.0&quot; y=&quot;0.0&quot; width=&quot;418&quot; height=&quot;143&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-32&quot; value=&quot;&amp;lt;div style=&amp;quot;white-space:nowrap;font-family:Microsoft YaHei;font-size:19px;font-weight:600;font-style:normal;line-height:1.2;&amp;quot;&amp;gt;时间离散与预测构造&amp;lt;/div&amp;gt;&quot; style=&quot;text;html=1;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;spacingTop=0;fontColor=#087D70;fontFamily=Microsoft YaHei;fontSize=19;fontStyle=1;strokeColor=none;fillColor=none;&quot; vertex=&quot;1&quot; parent=&quot;time-and-forecast-preparation&quot;&gt;
+          &lt;mxGeometry x=&quot;123.5&quot; y=&quot;9.379999999999995&quot; width=&quot;179.0&quot; height=&quot;22.8&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-33&quot; value=&quot;&quot; style=&quot;rounded=1;absoluteArcSize=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#087D70;strokeWidth=1.3;&quot; vertex=&quot;1&quot; parent=&quot;time-and-forecast-preparation&quot;&gt;
+          &lt;mxGeometry x=&quot;6.0&quot; y=&quot;47.0&quot; width=&quot;84&quot; height=&quot;78&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-34&quot; value=&quot;&amp;lt;div style=&amp;quot;white-space:nowrap;font-family:Microsoft YaHei;font-size:13.2px;font-weight:600;font-style:normal;line-height:1.2;&amp;quot;&amp;gt;10 分钟离散&amp;lt;/div&amp;gt;&quot; style=&quot;text;html=1;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;spacingTop=0;fontColor=#111111;fontFamily=Microsoft YaHei;fontSize=13.2;fontStyle=1;strokeColor=none;fillColor=none;&quot; vertex=&quot;1&quot; parent=&quot;time-and-forecast-preparation&quot;&gt;
+          &lt;mxGeometry x=&quot;11.375&quot; y=&quot;58.26400000000001&quot; width=&quot;81.25&quot; height=&quot;15.839999999999998&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-35&quot; value=&quot;&amp;lt;div style=&amp;quot;white-space:nowrap;font-family:Microsoft YaHei;font-size:17px;font-weight:600;font-style:normal;line-height:1.2;&amp;quot;&amp;gt;144 段/日&amp;lt;/div&amp;gt;&quot; style=&quot;text;html=1;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;spacingTop=0;fontColor=#111111;fontFamily=Microsoft YaHei;fontSize=17;fontStyle=1;strokeColor=none;fillColor=none;&quot; vertex=&quot;1&quot; parent=&quot;time-and-forecast-preparation&quot;&gt;
+          &lt;mxGeometry x=&quot;8.6875&quot; y=&quot;94.34000000000003&quot; width=&quot;86.625&quot; height=&quot;20.4&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-36&quot; value=&quot;&quot; style=&quot;rounded=1;absoluteArcSize=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#087D70;strokeWidth=1.3;&quot; vertex=&quot;1&quot; parent=&quot;time-and-forecast-preparation&quot;&gt;
+          &lt;mxGeometry x=&quot;112.0&quot; y=&quot;47.0&quot; width=&quot;92&quot; height=&quot;78&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-37&quot; value=&quot;&amp;lt;div style=&amp;quot;white-space:nowrap;font-family:Microsoft YaHei;font-size:13.2px;font-weight:600;font-style:normal;line-height:1.2;&amp;quot;&amp;gt;历史信息筛选&amp;lt;/div&amp;gt;&quot; style=&quot;text;html=1;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;spacingTop=0;fontColor=#111111;fontFamily=Microsoft YaHei;fontSize=13.2;fontStyle=1;strokeColor=none;fillColor=none;&quot; vertex=&quot;1&quot; parent=&quot;time-and-forecast-preparation&quot;&gt;
+          &lt;mxGeometry x=&quot;118.25&quot; y=&quot;58.26400000000001&quot; width=&quot;87.5&quot; height=&quot;15.839999999999998&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-38&quot; value=&quot;&amp;lt;div style=&amp;quot;white-space:nowrap;font-family:Microsoft YaHei;font-size:17px;font-weight:600;font-style:normal;line-height:1.2;&amp;quot;&amp;gt;同型最近日&amp;lt;/div&amp;gt;&quot; style=&quot;text;html=1;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;spacingTop=0;fontColor=#111111;fontFamily=Microsoft YaHei;fontSize=17;fontStyle=1;strokeColor=none;fillColor=none;&quot; vertex=&quot;1&quot; parent=&quot;time-and-forecast-preparation&quot;&gt;
+          &lt;mxGeometry x=&quot;115.5&quot; y=&quot;94.34000000000003&quot; width=&quot;93.0&quot; height=&quot;20.4&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-39&quot; value=&quot;&quot; style=&quot;rounded=1;absoluteArcSize=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#087D70;strokeWidth=1.3;&quot; vertex=&quot;1&quot; parent=&quot;time-and-forecast-preparation&quot;&gt;
+          &lt;mxGeometry x=&quot;223.0&quot; y=&quot;47.0&quot; width=&quot;85&quot; height=&quot;78&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-40&quot; value=&quot;&amp;lt;div style=&amp;quot;white-space:nowrap;font-family:Microsoft YaHei;font-size:12.833333333333334px;font-weight:600;font-style:normal;line-height:1.2;&amp;quot;&amp;gt;节点预报融合&amp;lt;/div&amp;gt;&quot; style=&quot;text;html=1;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;spacingTop=0;fontColor=#111111;fontFamily=Microsoft YaHei;fontSize=12.833333333333334;fontStyle=1;strokeColor=none;fillColor=none;&quot; vertex=&quot;1&quot; parent=&quot;time-and-forecast-preparation&quot;&gt;
+          &lt;mxGeometry x=&quot;226.875&quot; y=&quot;58.25666666666666&quot; width=&quot;85.25&quot; height=&quot;15.4&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-41&quot; value=&quot;&amp;lt;div style=&amp;quot;white-space:nowrap;font-family:Microsoft YaHei;font-size:17px;font-weight:600;font-style:normal;line-height:1.2;&amp;quot;&amp;gt;官方预报&amp;lt;/div&amp;gt;&quot; style=&quot;text;html=1;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;spacingTop=0;fontColor=#111111;fontFamily=Microsoft YaHei;fontSize=17;fontStyle=1;strokeColor=none;fillColor=none;&quot; vertex=&quot;1&quot; parent=&quot;time-and-forecast-preparation&quot;&gt;
+          &lt;mxGeometry x=&quot;231.5&quot; y=&quot;94.34000000000003&quot; width=&quot;76.0&quot; height=&quot;20.4&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-42&quot; value=&quot;&quot; style=&quot;rounded=1;absoluteArcSize=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#087D70;strokeWidth=1.3;&quot; vertex=&quot;1&quot; parent=&quot;time-and-forecast-preparation&quot;&gt;
+          &lt;mxGeometry x=&quot;325.0&quot; y=&quot;47.0&quot; width=&quot;87&quot; height=&quot;78&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-43&quot; value=&quot;&amp;lt;div style=&amp;quot;white-space:nowrap;font-family:Microsoft YaHei;font-size:11.285714285714286px;font-weight:600;font-style:normal;line-height:1.2;&amp;quot;&amp;gt;状态与价格对齐&amp;lt;/div&amp;gt;&quot; style=&quot;text;html=1;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;spacingTop=0;fontColor=#111111;fontFamily=Microsoft YaHei;fontSize=11.285714285714286;fontStyle=1;strokeColor=none;fillColor=none;&quot; vertex=&quot;1&quot; parent=&quot;time-and-forecast-preparation&quot;&gt;
+          &lt;mxGeometry x=&quot;329.125&quot; y=&quot;58.225714285714275&quot; width=&quot;86.75&quot; height=&quot;13.542857142857143&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-44&quot; value=&quot;&amp;lt;div style=&amp;quot;white-space:nowrap;font-family:Microsoft YaHei;font-size:17px;font-weight:600;font-style:normal;line-height:1.2;&amp;quot;&amp;gt;节点实测&amp;lt;/div&amp;gt;&quot; style=&quot;text;html=1;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;spacingTop=0;fontColor=#111111;fontFamily=Microsoft YaHei;fontSize=17;fontStyle=1;strokeColor=none;fillColor=none;&quot; vertex=&quot;1&quot; parent=&quot;time-and-forecast-preparation&quot;&gt;
+          &lt;mxGeometry x=&quot;334.5&quot; y=&quot;94.34000000000003&quot; width=&quot;76.0&quot; height=&quot;20.4&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-45&quot; value=&quot;&quot; style=&quot;edgeStyle=none;rounded=0;arcSize=14;html=1;strokeColor=#087D70;strokeWidth=1.4;endArrow=block;endFill=1;endSize=9;startArrow=none;startFill=1;startSize=9;dashed=0;&quot; edge=&quot;1&quot; parent=&quot;time-and-forecast-preparation&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;mxPoint x=&quot;90.0&quot; y=&quot;79.0&quot; as=&quot;sourcePoint&quot; /&gt;
+            &lt;mxPoint x=&quot;110.0&quot; y=&quot;79.0&quot; as=&quot;targetPoint&quot; /&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-46&quot; value=&quot;&quot; style=&quot;edgeStyle=none;rounded=0;arcSize=14;html=1;strokeColor=#087D70;strokeWidth=1.4;endArrow=block;endFill=1;endSize=9;startArrow=none;startFill=1;startSize=9;dashed=0;&quot; edge=&quot;1&quot; parent=&quot;time-and-forecast-preparation&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;mxPoint x=&quot;204.0&quot; y=&quot;79.0&quot; as=&quot;sourcePoint&quot; /&gt;
+            &lt;mxPoint x=&quot;221.0&quot; y=&quot;79.0&quot; as=&quot;targetPoint&quot; /&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-47&quot; value=&quot;&quot; style=&quot;edgeStyle=none;rounded=0;arcSize=14;html=1;strokeColor=#087D70;strokeWidth=1.4;endArrow=block;endFill=1;endSize=9;startArrow=none;startFill=1;startSize=9;dashed=0;&quot; edge=&quot;1&quot; parent=&quot;time-and-forecast-preparation&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;mxPoint x=&quot;308.0&quot; y=&quot;79.0&quot; as=&quot;sourcePoint&quot; /&gt;
+            &lt;mxPoint x=&quot;323.0&quot; y=&quot;79.0&quot; as=&quot;targetPoint&quot; /&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;shared-mathematical-model&quot; value=&quot;&quot; style=&quot;group;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;431.0&quot; y=&quot;217.0&quot; width=&quot;244.0&quot; height=&quot;358.0&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-49&quot; value=&quot;&quot; style=&quot;rounded=1;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#FCFCFF;strokeColor=#142E80;strokeWidth=1.8;&quot; vertex=&quot;1&quot; parent=&quot;shared-mathematical-model&quot;&gt;
+          &lt;mxGeometry x=&quot;0.0&quot; y=&quot;0.0&quot; width=&quot;244&quot; height=&quot;358&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-50&quot; value=&quot;&amp;lt;div style=&amp;quot;white-space:nowrap;font-family:Microsoft YaHei;font-size:20px;font-weight:600;font-style:normal;line-height:1.2;&amp;quot;&amp;gt;共享数学模型&amp;lt;/div&amp;gt;&quot; style=&quot;text;html=1;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;spacingTop=0;fontColor=#142E80;fontFamily=Microsoft YaHei;fontSize=20;fontStyle=1;strokeColor=none;fillColor=none;&quot; vertex=&quot;1&quot; parent=&quot;shared-mathematical-model&quot;&gt;
+          &lt;mxGeometry x=&quot;62.0&quot; y=&quot;9.400000000000006&quot; width=&quot;128.0&quot; height=&quot;24.0&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-51&quot; value=&quot;&amp;lt;div style=&amp;quot;white-space:nowrap;font-family:Cambria;font-size:21.5px;line-height:1.2&amp;quot;&amp;gt;&amp;lt;i&amp;gt;g&amp;lt;/i&amp;gt;&amp;lt;sub style=&amp;quot;font-size:62%&amp;quot;&amp;gt;t&amp;lt;/sub&amp;gt; + &amp;lt;i&amp;gt;P&amp;lt;/i&amp;gt;&amp;lt;sub style=&amp;quot;font-size:62%&amp;quot;&amp;gt;t&amp;lt;/sub&amp;gt; + &amp;lt;i&amp;gt;u&amp;lt;/i&amp;gt;&amp;lt;sub style=&amp;quot;font-size:62%&amp;quot;&amp;gt;t&amp;lt;/sub&amp;gt; − &amp;lt;i&amp;gt;c&amp;lt;/i&amp;gt;&amp;lt;sub style=&amp;quot;font-size:62%&amp;quot;&amp;gt;t&amp;lt;/sub&amp;gt; ≥ &amp;lt;i&amp;gt;L&amp;lt;/i&amp;gt;&amp;lt;sub style=&amp;quot;font-size:62%&amp;quot;&amp;gt;t&amp;lt;/sub&amp;gt;&amp;lt;/div&amp;gt;&quot; style=&quot;text;html=1;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;fontColor=#111111;fontFamily=Cambria;fontSize=21.5;strokeColor=none;fillColor=none;&quot; vertex=&quot;1&quot; parent=&quot;shared-mathematical-model&quot;&gt;
+          &lt;mxGeometry x=&quot;31.0&quot; y=&quot;43.0&quot; width=&quot;178.25&quot; height=&quot;34.4&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-52&quot; value=&quot;&amp;lt;div style=&amp;quot;white-space:nowrap;font-family:Cambria;font-size:21.5px;line-height:1.2&amp;quot;&amp;gt;&amp;lt;i&amp;gt;S&amp;lt;/i&amp;gt;&amp;lt;sub style=&amp;quot;font-size:62%&amp;quot;&amp;gt;t&amp;lt;/sub&amp;gt; = &amp;lt;i&amp;gt;S&amp;lt;/i&amp;gt;&amp;lt;sub style=&amp;quot;font-size:62%&amp;quot;&amp;gt;t−1&amp;lt;/sub&amp;gt; + &amp;lt;i&amp;gt;η&amp;lt;/i&amp;gt;&amp;lt;i&amp;gt;c&amp;lt;/i&amp;gt;&amp;lt;sub style=&amp;quot;font-size:62%&amp;quot;&amp;gt;t&amp;lt;/sub&amp;gt; − &amp;lt;span style=&amp;quot;display:inline-block;vertical-align:middle;text-align:center;font-size:83%;line-height:1.08;margin:0 2px&amp;quot;&amp;gt;&amp;lt;span style=&amp;quot;display:block;border-bottom:1px solid #111111;padding:0 2px&amp;quot;&amp;gt;&amp;lt;i&amp;gt;u&amp;lt;/i&amp;gt;&amp;lt;sub&amp;gt;t&amp;lt;/sub&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;span style=&amp;quot;display:block;padding:0 2px&amp;quot;&amp;gt;&amp;lt;i&amp;gt;η&amp;lt;/i&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;/span&amp;gt;&amp;lt;/div&amp;gt;&quot; style=&quot;text;html=1;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;fontColor=#111111;fontFamily=Cambria;fontSize=21.5;strokeColor=none;fillColor=none;&quot; vertex=&quot;1&quot; parent=&quot;shared-mathematical-model&quot;&gt;
+          &lt;mxGeometry x=&quot;31.0&quot; y=&quot;82.0&quot; width=&quot;166.375&quot; height=&quot;34.4&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-53&quot; value=&quot;&amp;lt;div style=&amp;quot;white-space:nowrap;font-family:Cambria;font-size:21.5px;line-height:1.2&amp;quot;&amp;gt;&amp;lt;i&amp;gt;S&amp;lt;/i&amp;gt;&amp;lt;sub style=&amp;quot;font-size:62%&amp;quot;&amp;gt;min&amp;lt;/sub&amp;gt; ≤ &amp;lt;i&amp;gt;S&amp;lt;/i&amp;gt;&amp;lt;sub style=&amp;quot;font-size:62%&amp;quot;&amp;gt;t&amp;lt;/sub&amp;gt; ≤ &amp;lt;i&amp;gt;S&amp;lt;/i&amp;gt;&amp;lt;sub style=&amp;quot;font-size:62%&amp;quot;&amp;gt;max&amp;lt;/sub&amp;gt;&amp;lt;/div&amp;gt;&quot; style=&quot;text;html=1;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;fontColor=#111111;fontFamily=Cambria;fontSize=21.5;strokeColor=none;fillColor=none;&quot; vertex=&quot;1&quot; parent=&quot;shared-mathematical-model&quot;&gt;
+          &lt;mxGeometry x=&quot;31.0&quot; y=&quot;121.0&quot; width=&quot;137.875&quot; height=&quot;34.4&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-54&quot; value=&quot;&amp;lt;div style=&amp;quot;white-space:nowrap;font-family:Cambria;font-size:21.5px;line-height:1.2&amp;quot;&amp;gt;0 ≤ &amp;lt;i&amp;gt;c&amp;lt;/i&amp;gt;&amp;lt;sub style=&amp;quot;font-size:62%&amp;quot;&amp;gt;t&amp;lt;/sub&amp;gt;, &amp;lt;i&amp;gt;u&amp;lt;/i&amp;gt;&amp;lt;sub style=&amp;quot;font-size:62%&amp;quot;&amp;gt;t&amp;lt;/sub&amp;gt; ≤ &amp;lt;i&amp;gt;Ē&amp;lt;/i&amp;gt;&amp;lt;/div&amp;gt;&quot; style=&quot;text;html=1;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;fontColor=#111111;fontFamily=Cambria;fontSize=21.5;strokeColor=none;fillColor=none;&quot; vertex=&quot;1&quot; parent=&quot;shared-mathematical-model&quot;&gt;
+          &lt;mxGeometry x=&quot;31.0&quot; y=&quot;154.0&quot; width=&quot;117.875&quot; height=&quot;34.4&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-55&quot; value=&quot;&amp;lt;div style=&amp;quot;white-space:nowrap;font-family:Cambria;font-size:21.5px;line-height:1.2&amp;quot;&amp;gt;&amp;lt;i&amp;gt;g&amp;lt;/i&amp;gt;&amp;lt;sub style=&amp;quot;font-size:62%&amp;quot;&amp;gt;t&amp;lt;/sub&amp;gt;, &amp;lt;i&amp;gt;c&amp;lt;/i&amp;gt;&amp;lt;sub style=&amp;quot;font-size:62%&amp;quot;&amp;gt;t&amp;lt;/sub&amp;gt;, &amp;lt;i&amp;gt;u&amp;lt;/i&amp;gt;&amp;lt;sub style=&amp;quot;font-size:62%&amp;quot;&amp;gt;t&amp;lt;/sub&amp;gt; ≥ 0&amp;lt;/div&amp;gt;&quot; style=&quot;text;html=1;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;fontColor=#111111;fontFamily=Cambria;fontSize=21.5;strokeColor=none;fillColor=none;&quot; vertex=&quot;1&quot; parent=&quot;shared-mathematical-model&quot;&gt;
+          &lt;mxGeometry x=&quot;31.0&quot; y=&quot;186.0&quot; width=&quot;110.125&quot; height=&quot;34.4&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-56&quot; value=&quot;&quot; style=&quot;rounded=1;absoluteArcSize=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#142E80;strokeWidth=1.5;&quot; vertex=&quot;1&quot; parent=&quot;shared-mathematical-model&quot;&gt;
+          &lt;mxGeometry x=&quot;17.0&quot; y=&quot;230.0&quot; width=&quot;216&quot; height=&quot;49&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;objective-function&quot; value=&quot;&amp;lt;div style=&amp;quot;white-space:nowrap;font-family:Cambria;font-size:17px;line-height:1.2&amp;quot;&amp;gt;min &amp;lt;i&amp;gt;∑&amp;lt;/i&amp;gt;&amp;lt;sub style=&amp;quot;font-size:62%&amp;quot;&amp;gt;t&amp;lt;/sub&amp;gt;&amp;lt;i&amp;gt;π&amp;lt;/i&amp;gt;&amp;lt;sub style=&amp;quot;font-size:62%&amp;quot;&amp;gt;t&amp;lt;/sub&amp;gt;&amp;lt;i&amp;gt;g&amp;lt;/i&amp;gt;&amp;lt;sub style=&amp;quot;font-size:62%&amp;quot;&amp;gt;t&amp;lt;/sub&amp;gt; − &amp;lt;i&amp;gt;λ&amp;lt;/i&amp;gt;&amp;lt;i&amp;gt;S&amp;lt;/i&amp;gt;&amp;lt;sub style=&amp;quot;font-size:62%&amp;quot;&amp;gt;T&amp;lt;/sub&amp;gt; + &amp;lt;i&amp;gt;ε&amp;lt;/i&amp;gt;&amp;lt;i&amp;gt;∑&amp;lt;/i&amp;gt;(&amp;lt;i&amp;gt;c&amp;lt;/i&amp;gt;&amp;lt;sub style=&amp;quot;font-size:62%&amp;quot;&amp;gt;t&amp;lt;/sub&amp;gt; + &amp;lt;i&amp;gt;u&amp;lt;/i&amp;gt;&amp;lt;sub style=&amp;quot;font-size:62%&amp;quot;&amp;gt;t&amp;lt;/sub&amp;gt;)&amp;lt;/div&amp;gt;&quot; style=&quot;text;html=1;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;fontColor=#111111;fontFamily=Cambria;fontSize=17;strokeColor=none;fillColor=none;&quot; vertex=&quot;1&quot; parent=&quot;shared-mathematical-model&quot;&gt;
+          &lt;mxGeometry x=&quot;18.875&quot; y=&quot;241.0&quot; width=&quot;222.25&quot; height=&quot;27.200000000000003&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-58&quot; value=&quot;&amp;lt;div style=&amp;quot;white-space:nowrap;font-family:Microsoft YaHei;font-size:18.5px;font-weight:600;font-style:normal;line-height:1.2;&amp;quot;&amp;gt;前缀和减少状态变量&amp;lt;/div&amp;gt;&quot; style=&quot;text;html=1;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;spacingTop=0;fontColor=#111111;fontFamily=Microsoft YaHei;fontSize=18.5;fontStyle=1;strokeColor=none;fillColor=none;&quot; vertex=&quot;1&quot; parent=&quot;shared-mathematical-model&quot;&gt;
+          &lt;mxGeometry x=&quot;38.75&quot; y=&quot;298.37&quot; width=&quot;174.5&quot; height=&quot;22.2&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-59&quot; value=&quot;&amp;lt;div style=&amp;quot;white-space:nowrap;font-family:Microsoft YaHei;font-size:18.5px;font-weight:600;font-style:normal;line-height:1.2;&amp;quot;&amp;gt;约束 → 求解&amp;lt;/div&amp;gt;&quot; style=&quot;text;html=1;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;spacingTop=0;fontColor=#111111;fontFamily=Microsoft YaHei;fontSize=18.5;fontStyle=1;strokeColor=none;fillColor=none;&quot; vertex=&quot;1&quot; parent=&quot;shared-mathematical-model&quot;&gt;
+          &lt;mxGeometry x=&quot;70.25&quot; y=&quot;326.37&quot; width=&quot;111.5&quot; height=&quot;22.2&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;question-1&quot; value=&quot;&quot; style=&quot;group;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;793.0&quot; y=&quot;47.0&quot; width=&quot;209.0&quot; height=&quot;110.19999999999999&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-61&quot; value=&quot;&quot; style=&quot;rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#FFFCF7;strokeColor=#C7560A;strokeWidth=1.4;&quot; vertex=&quot;1&quot; parent=&quot;question-1&quot;&gt;
+          &lt;mxGeometry x=&quot;0.0&quot; y=&quot;0.0&quot; width=&quot;209&quot; height=&quot;108&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-62&quot; value=&quot;&amp;lt;div style=&amp;quot;white-space:nowrap;font-family:Microsoft YaHei;font-size:18.5px;font-weight:600;font-style:normal;line-height:1.2;&amp;quot;&amp;gt;问题一：确定性基准&amp;lt;/div&amp;gt;&quot; style=&quot;text;html=1;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;spacingTop=0;fontColor=#C7560A;fontFamily=Microsoft YaHei;fontSize=18.5;fontStyle=1;strokeColor=none;fillColor=none;&quot; vertex=&quot;1&quot; parent=&quot;question-1&quot;&gt;
+          &lt;mxGeometry x=&quot;21.25&quot; y=&quot;8.369999999999997&quot; width=&quot;174.5&quot; height=&quot;22.2&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-63&quot; value=&quot;&amp;lt;div style=&amp;quot;white-space:nowrap;font-family:Cambria;font-size:23px;line-height:1.2&amp;quot;&amp;gt;&amp;lt;i&amp;gt;S&amp;lt;/i&amp;gt;&amp;lt;sub style=&amp;quot;font-size:62%&amp;quot;&amp;gt;T&amp;lt;/sub&amp;gt; = &amp;lt;i&amp;gt;S&amp;lt;/i&amp;gt;&amp;lt;sub style=&amp;quot;font-size:62%&amp;quot;&amp;gt;0&amp;lt;/sub&amp;gt;&amp;lt;/div&amp;gt;&quot; style=&quot;text;html=1;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;fontColor=#111111;fontFamily=Cambria;fontSize=23;strokeColor=none;fillColor=none;&quot; vertex=&quot;1&quot; parent=&quot;question-1&quot;&gt;
+          &lt;mxGeometry x=&quot;43.0&quot; y=&quot;43.0&quot; width=&quot;73.625&quot; height=&quot;36.800000000000004&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-64&quot; value=&quot;&amp;lt;div style=&amp;quot;white-space:nowrap;font-family:Cambria;font-size:22px;line-height:1.2&amp;quot;&amp;gt;&amp;lt;i&amp;gt;g&amp;lt;/i&amp;gt;&amp;lt;sub style=&amp;quot;font-size:62%&amp;quot;&amp;gt;t&amp;lt;/sub&amp;gt;,  &amp;lt;i&amp;gt;c&amp;lt;/i&amp;gt;&amp;lt;sub style=&amp;quot;font-size:62%&amp;quot;&amp;gt;t&amp;lt;/sub&amp;gt;,  &amp;lt;i&amp;gt;u&amp;lt;/i&amp;gt;&amp;lt;sub style=&amp;quot;font-size:62%&amp;quot;&amp;gt;t&amp;lt;/sub&amp;gt;,  &amp;lt;i&amp;gt;S&amp;lt;/i&amp;gt;&amp;lt;sub style=&amp;quot;font-size:62%&amp;quot;&amp;gt;t&amp;lt;/sub&amp;gt;&amp;lt;/div&amp;gt;&quot; style=&quot;text;html=1;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;fontColor=#111111;fontFamily=Cambria;fontSize=22;strokeColor=none;fillColor=none;&quot; vertex=&quot;1&quot; parent=&quot;question-1&quot;&gt;
+          &lt;mxGeometry x=&quot;43.0&quot; y=&quot;75.0&quot; width=&quot;118.625&quot; height=&quot;35.2&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;question-2&quot; value=&quot;&quot; style=&quot;group;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;793.0&quot; y=&quot;206.0&quot; width=&quot;209.0&quot; height=&quot;110.0&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-66&quot; value=&quot;&quot; style=&quot;rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#FFFCF7;strokeColor=#C7560A;strokeWidth=1.4;&quot; vertex=&quot;1&quot; parent=&quot;question-2&quot;&gt;
+          &lt;mxGeometry x=&quot;0.0&quot; y=&quot;0.0&quot; width=&quot;209&quot; height=&quot;110&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-67&quot; value=&quot;&amp;lt;div style=&amp;quot;white-space:nowrap;font-family:Microsoft YaHei;font-size:18.5px;font-weight:600;font-style:normal;line-height:1.2;&amp;quot;&amp;gt;问题二：逐日计划&amp;lt;/div&amp;gt;&quot; style=&quot;text;html=1;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;spacingTop=0;fontColor=#C7560A;fontFamily=Microsoft YaHei;fontSize=18.5;fontStyle=1;strokeColor=none;fillColor=none;&quot; vertex=&quot;1&quot; parent=&quot;question-2&quot;&gt;
+          &lt;mxGeometry x=&quot;30.5&quot; y=&quot;8.370000000000005&quot; width=&quot;156.0&quot; height=&quot;22.2&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-68&quot; value=&quot;&amp;lt;div style=&amp;quot;white-space:nowrap;font-family:Microsoft YaHei;font-size:18.5px;font-weight:600;font-style:normal;line-height:1.2;&amp;quot;&amp;gt;双侧备用裕度&amp;lt;/div&amp;gt;&quot; style=&quot;text;html=1;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;spacingTop=0;fontColor=#111111;fontFamily=Microsoft YaHei;fontSize=18.5;fontStyle=1;strokeColor=none;fillColor=none;&quot; vertex=&quot;1&quot; parent=&quot;question-2&quot;&gt;
+          &lt;mxGeometry x=&quot;41.0&quot; y=&quot;44.370000000000005&quot; width=&quot;119.0&quot; height=&quot;22.2&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-69&quot; value=&quot;&amp;lt;div style=&amp;quot;white-space:nowrap;font-family:Cambria;font-size:22px;line-height:1.2&amp;quot;&amp;gt;&amp;lt;i&amp;gt;ρ&amp;lt;/i&amp;gt;&amp;lt;/div&amp;gt;&quot; style=&quot;text;html=1;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;fontColor=#111111;fontFamily=Cambria;fontSize=22;strokeColor=none;fillColor=none;&quot; vertex=&quot;1&quot; parent=&quot;question-2&quot;&gt;
+          &lt;mxGeometry x=&quot;164.0&quot; y=&quot;43.0&quot; width=&quot;21.625&quot; height=&quot;35.2&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-70&quot; value=&quot;&amp;lt;div style=&amp;quot;white-space:nowrap;font-family:Microsoft YaHei;font-size:19px;font-weight:600;font-style:normal;line-height:1.2;&amp;quot;&amp;gt;全年逐日计划&amp;lt;/div&amp;gt;&quot; style=&quot;text;html=1;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;spacingTop=0;fontColor=#111111;fontFamily=Microsoft YaHei;fontSize=19;fontStyle=1;strokeColor=none;fillColor=none;&quot; vertex=&quot;1&quot; parent=&quot;question-2&quot;&gt;
+          &lt;mxGeometry x=&quot;47.5&quot; y=&quot;73.38&quot; width=&quot;122.0&quot; height=&quot;22.8&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;question-3&quot; value=&quot;&quot; style=&quot;group;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;793.0&quot; y=&quot;361.0&quot; width=&quot;209.0&quot; height=&quot;177.0&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-72&quot; value=&quot;&quot; style=&quot;rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#FFFCF7;strokeColor=#C7560A;strokeWidth=1.4;&quot; vertex=&quot;1&quot; parent=&quot;question-3&quot;&gt;
+          &lt;mxGeometry x=&quot;0.0&quot; y=&quot;0.0&quot; width=&quot;209&quot; height=&quot;177&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-73&quot; value=&quot;&amp;lt;div style=&amp;quot;white-space:nowrap;font-family:Microsoft YaHei;font-size:18.5px;font-weight:600;font-style:normal;line-height:1.2;&amp;quot;&amp;gt;问题三：滚动修正&amp;lt;/div&amp;gt;&quot; style=&quot;text;html=1;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;spacingTop=0;fontColor=#C7560A;fontFamily=Microsoft YaHei;fontSize=18.5;fontStyle=1;strokeColor=none;fillColor=none;&quot; vertex=&quot;1&quot; parent=&quot;question-3&quot;&gt;
+          &lt;mxGeometry x=&quot;30.5&quot; y=&quot;8.370000000000005&quot; width=&quot;156.0&quot; height=&quot;22.2&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-74&quot; value=&quot;&amp;lt;div style=&amp;quot;white-space:nowrap;font-family:Microsoft YaHei;font-size:18.5px;font-weight:600;font-style:normal;line-height:1.2;&amp;quot;&amp;gt;0:00 建立&amp;lt;/div&amp;gt;&quot; style=&quot;text;html=1;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;spacingTop=0;fontColor=#111111;fontFamily=Microsoft YaHei;fontSize=18.5;fontStyle=1;strokeColor=none;fillColor=none;&quot; vertex=&quot;1&quot; parent=&quot;question-3&quot;&gt;
+          &lt;mxGeometry x=&quot;42.0&quot; y=&quot;50.370000000000005&quot; width=&quot;89.875&quot; height=&quot;22.2&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-75&quot; value=&quot;&amp;lt;div style=&amp;quot;white-space:nowrap;font-family:Cambria;font-size:23px;line-height:1.2&amp;quot;&amp;gt;&amp;lt;i&amp;gt;g&amp;lt;/i&amp;gt;&amp;lt;sup style=&amp;quot;font-size:62%&amp;quot;&amp;gt;0&amp;lt;/sup&amp;gt;&amp;lt;/div&amp;gt;&quot; style=&quot;text;html=1;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;fontColor=#111111;fontFamily=Cambria;fontSize=23;strokeColor=none;fillColor=none;&quot; vertex=&quot;1&quot; parent=&quot;question-3&quot;&gt;
+          &lt;mxGeometry x=&quot;130.0&quot; y=&quot;46.0&quot; width=&quot;30.875&quot; height=&quot;36.800000000000004&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-76&quot; value=&quot;&amp;lt;div style=&amp;quot;white-space:nowrap;font-family:Cambria;font-size:23px;line-height:1.2&amp;quot;&amp;gt;&amp;lt;i&amp;gt;g̃&amp;lt;/i&amp;gt;,  &amp;lt;i&amp;gt;e&amp;lt;/i&amp;gt;&amp;lt;sup style=&amp;quot;font-size:62%&amp;quot;&amp;gt;ct&amp;lt;/sup&amp;gt;&amp;lt;/div&amp;gt;&quot; style=&quot;text;html=1;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;fontColor=#111111;fontFamily=Cambria;fontSize=23;strokeColor=none;fillColor=none;&quot; vertex=&quot;1&quot; parent=&quot;question-3&quot;&gt;
+          &lt;mxGeometry x=&quot;42.0&quot; y=&quot;81.0&quot; width=&quot;59.625&quot; height=&quot;36.800000000000004&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-77&quot; value=&quot;&amp;lt;div style=&amp;quot;white-space:nowrap;font-family:Microsoft YaHei;font-size:19px;font-weight:600;font-style:normal;line-height:1.2;&amp;quot;&amp;gt;已执行时段锁定&amp;lt;/div&amp;gt;&quot; style=&quot;text;html=1;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;spacingTop=0;fontColor=#111111;fontFamily=Microsoft YaHei;fontSize=19;fontStyle=1;strokeColor=none;fillColor=none;&quot; vertex=&quot;1&quot; parent=&quot;question-3&quot;&gt;
+          &lt;mxGeometry x=&quot;38.0&quot; y=&quot;139.38&quot; width=&quot;141.0&quot; height=&quot;22.8&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;question-4&quot; value=&quot;&quot; style=&quot;group;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;793.0&quot; y=&quot;587.0&quot; width=&quot;209.0&quot; height=&quot;113.0&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-79&quot; value=&quot;&quot; style=&quot;rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#FFFCF7;strokeColor=#C7560A;strokeWidth=1.4;&quot; vertex=&quot;1&quot; parent=&quot;question-4&quot;&gt;
+          &lt;mxGeometry x=&quot;0.0&quot; y=&quot;0.0&quot; width=&quot;209&quot; height=&quot;113&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-80&quot; value=&quot;&amp;lt;div style=&amp;quot;white-space:nowrap;font-family:Microsoft YaHei;font-size:18.5px;font-weight:600;font-style:normal;line-height:1.2;&amp;quot;&amp;gt;问题四：电价情景&amp;lt;/div&amp;gt;&quot; style=&quot;text;html=1;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;spacingTop=0;fontColor=#C7560A;fontFamily=Microsoft YaHei;fontSize=18.5;fontStyle=1;strokeColor=none;fillColor=none;&quot; vertex=&quot;1&quot; parent=&quot;question-4&quot;&gt;
+          &lt;mxGeometry x=&quot;30.5&quot; y=&quot;8.370000000000005&quot; width=&quot;156.0&quot; height=&quot;22.2&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-81&quot; value=&quot;&amp;lt;div style=&amp;quot;white-space:nowrap;font-family:Microsoft YaHei;font-size:19px;font-weight:600;font-style:normal;line-height:1.2;&amp;quot;&amp;gt;替换固定电价&amp;lt;/div&amp;gt;&quot; style=&quot;text;html=1;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;spacingTop=0;fontColor=#111111;fontFamily=Microsoft YaHei;fontSize=19;fontStyle=1;strokeColor=none;fillColor=none;&quot; vertex=&quot;1&quot; parent=&quot;question-4&quot;&gt;
+          &lt;mxGeometry x=&quot;47.5&quot; y=&quot;51.379999999999995&quot; width=&quot;122.0&quot; height=&quot;22.8&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-82&quot; value=&quot;&amp;lt;div style=&amp;quot;white-space:nowrap;font-family:Microsoft YaHei;font-size:19px;font-weight:600;font-style:normal;line-height:1.2;&amp;quot;&amp;gt;成本和轨迹&amp;lt;/div&amp;gt;&quot; style=&quot;text;html=1;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;spacingTop=0;fontColor=#111111;fontFamily=Microsoft YaHei;fontSize=19;fontStyle=1;strokeColor=none;fillColor=none;&quot; vertex=&quot;1&quot; parent=&quot;question-4&quot;&gt;
+          &lt;mxGeometry x=&quot;57.0&quot; y=&quot;80.38&quot; width=&quot;103.0&quot; height=&quot;22.8&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;input-typical-day&quot; value=&quot;&quot; style=&quot;edgeStyle=none;rounded=1;arcSize=14;html=1;strokeColor=#087D70;strokeWidth=1.5;endArrow=block;endFill=1;endSize=9;startArrow=none;startFill=1;startSize=9;dashed=0;exitX=1.0;exitY=0.4954954954954955;exitDx=0;exitDy=0;exitPerimeter=0;entryX=-0.00819672131147541;entryY=0.20391061452513967;entryDx=0;entryDy=0;entryPerimeter=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;attachment-1&quot; target=&quot;shared-mathematical-model&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;mxPoint x=&quot;264.0&quot; y=&quot;71.0&quot; as=&quot;sourcePoint&quot; /&gt;
+            &lt;mxPoint x=&quot;429.0&quot; y=&quot;290.0&quot; as=&quot;targetPoint&quot; /&gt;
+            &lt;Array as=&quot;points&quot;&gt;
+              &lt;mxPoint x=&quot;375.0&quot; y=&quot;71.0&quot; /&gt;
+              &lt;mxPoint x=&quot;375.0&quot; y=&quot;290.0&quot; /&gt;
+            &lt;/Array&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;input-annual-data&quot; value=&quot;&quot; style=&quot;edgeStyle=none;rounded=1;arcSize=14;html=1;strokeColor=#087D70;strokeWidth=1.5;endArrow=block;endFill=1;endSize=9;startArrow=none;startFill=1;startSize=9;dashed=0;exitX=1.0;exitY=0.5056179775280899;exitDx=0;exitDy=0;exitPerimeter=0;entryX=-0.00819672131147541;entryY=0.4022346368715084;entryDx=0;entryDy=0;entryPerimeter=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;attachment-2&quot; target=&quot;shared-mathematical-model&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;mxPoint x=&quot;264.0&quot; y=&quot;192.0&quot; as=&quot;sourcePoint&quot; /&gt;
+            &lt;mxPoint x=&quot;429.0&quot; y=&quot;361.0&quot; as=&quot;targetPoint&quot; /&gt;
+            &lt;Array as=&quot;points&quot;&gt;
+              &lt;mxPoint x=&quot;352.0&quot; y=&quot;192.0&quot; /&gt;
+              &lt;mxPoint x=&quot;352.0&quot; y=&quot;361.0&quot; /&gt;
+            &lt;/Array&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;input-grid-forecast&quot; value=&quot;&quot; style=&quot;edgeStyle=none;rounded=1;arcSize=14;html=1;strokeColor=#087D70;strokeWidth=1.5;endArrow=block;endFill=1;endSize=9;startArrow=none;startFill=1;startSize=9;dashed=1;exitX=1.0131004366812226;exitY=0.5111111111111111;exitDx=0;exitDy=0;exitPerimeter=0;entryX=-0.00819672131147541;entryY=0.24581005586592178;entryDx=0;entryDy=0;entryPerimeter=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;attachment-3&quot; target=&quot;shared-mathematical-model&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;mxPoint x=&quot;267.0&quot; y=&quot;302.0&quot; as=&quot;sourcePoint&quot; /&gt;
+            &lt;mxPoint x=&quot;429.0&quot; y=&quot;305.0&quot; as=&quot;targetPoint&quot; /&gt;
+            &lt;Array as=&quot;points&quot;&gt;
+              &lt;mxPoint x=&quot;354.0&quot; y=&quot;302.0&quot; /&gt;
+              &lt;mxPoint x=&quot;354.0&quot; y=&quot;305.0&quot; /&gt;
+            &lt;/Array&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;input-price&quot; value=&quot;&quot; style=&quot;edgeStyle=none;rounded=1;arcSize=14;html=1;strokeColor=#087D70;strokeWidth=1.5;endArrow=block;endFill=1;endSize=9;startArrow=none;startFill=1;startSize=9;dashed=1;exitX=1.0131004366812226;exitY=0.47126436781609193;exitDx=0;exitDy=0;exitPerimeter=0;entryX=-0.00819672131147541;entryY=0.5363128491620112;entryDx=0;entryDy=0;entryPerimeter=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;attachment-4&quot; target=&quot;shared-mathematical-model&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;mxPoint x=&quot;267.0&quot; y=&quot;409.0&quot; as=&quot;sourcePoint&quot; /&gt;
+            &lt;mxPoint x=&quot;429.0&quot; y=&quot;409.0&quot; as=&quot;targetPoint&quot; /&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;preparation-to-model&quot; value=&quot;&quot; style=&quot;edgeStyle=none;rounded=1;arcSize=14;html=1;strokeColor=#087D70;strokeWidth=1.5;endArrow=block;endFill=1;endSize=9;startArrow=none;startFill=1;startSize=9;dashed=0;exitX=0.8803827751196173;exitY=0.32867132867132864;exitDx=0;exitDy=0;exitPerimeter=0;entryX=-0.00819672131147541;entryY=0.7402234636871509;entryDx=0;entryDy=0;entryPerimeter=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;time-and-forecast-preparation&quot; target=&quot;shared-mathematical-model&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;mxPoint x=&quot;380.0&quot; y=&quot;629.0&quot; as=&quot;sourcePoint&quot; /&gt;
+            &lt;mxPoint x=&quot;429.0&quot; y=&quot;482.0&quot; as=&quot;targetPoint&quot; /&gt;
+            &lt;Array as=&quot;points&quot;&gt;
+              &lt;mxPoint x=&quot;380.0&quot; y=&quot;482.0&quot; /&gt;
+            &lt;/Array&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;model-to-q1&quot; value=&quot;&quot; style=&quot;edgeStyle=none;rounded=1;arcSize=14;html=1;strokeColor=#C7560A;strokeWidth=1.5;endArrow=block;endFill=1;endSize=9;startArrow=none;startFill=1;startSize=9;dashed=0;exitX=1.0;exitY=0.4776536312849162;exitDx=0;exitDy=0;exitPerimeter=0;entryX=-0.009569377990430622;entryY=0.49001814882032674;entryDx=0;entryDy=0;entryPerimeter=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;shared-mathematical-model&quot; target=&quot;question-1&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;mxPoint x=&quot;675.0&quot; y=&quot;388.0&quot; as=&quot;sourcePoint&quot; /&gt;
+            &lt;mxPoint x=&quot;791.0&quot; y=&quot;101.0&quot; as=&quot;targetPoint&quot; /&gt;
+            &lt;Array as=&quot;points&quot;&gt;
+              &lt;mxPoint x=&quot;722.0&quot; y=&quot;388.0&quot; /&gt;
+              &lt;mxPoint x=&quot;722.0&quot; y=&quot;101.0&quot; /&gt;
+            &lt;/Array&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;model-to-q2&quot; value=&quot;&quot; style=&quot;edgeStyle=none;rounded=1;arcSize=14;html=1;strokeColor=#C7560A;strokeWidth=1.5;endArrow=block;endFill=1;endSize=9;startArrow=none;startFill=1;startSize=9;dashed=0;entryX=-0.009569377990430622;entryY=0.6727272727272727;entryDx=0;entryDy=0;entryPerimeter=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot; target=&quot;question-2&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;mxPoint x=&quot;722.0&quot; y=&quot;280.0&quot; as=&quot;sourcePoint&quot; /&gt;
+            &lt;mxPoint x=&quot;791.0&quot; y=&quot;280.0&quot; as=&quot;targetPoint&quot; /&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;q1-to-q2-extension&quot; value=&quot;&quot; style=&quot;edgeStyle=none;rounded=1;arcSize=14;html=1;strokeColor=#666666;strokeWidth=1.5;endArrow=block;endFill=1;endSize=9;startArrow=none;startFill=1;startSize=9;dashed=1;entryX=-0.009569377990430622;entryY=0.39090909090909093;entryDx=0;entryDy=0;entryPerimeter=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot; target=&quot;question-2&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;mxPoint x=&quot;722.0&quot; y=&quot;249.0&quot; as=&quot;sourcePoint&quot; /&gt;
+            &lt;mxPoint x=&quot;791.0&quot; y=&quot;249.0&quot; as=&quot;targetPoint&quot; /&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;model-to-q3&quot; value=&quot;&quot; style=&quot;edgeStyle=none;rounded=1;arcSize=14;html=1;strokeColor=#666666;strokeWidth=1.5;endArrow=block;endFill=1;endSize=9;startArrow=none;startFill=1;startSize=9;dashed=1;exitX=1.0;exitY=0.553072625698324;exitDx=0;exitDy=0;exitPerimeter=0;entryX=-0.009569377990430622;entryY=0.847457627118644;entryDx=0;entryDy=0;entryPerimeter=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;shared-mathematical-model&quot; target=&quot;question-3&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;mxPoint x=&quot;675.0&quot; y=&quot;415.0&quot; as=&quot;sourcePoint&quot; /&gt;
+            &lt;mxPoint x=&quot;791.0&quot; y=&quot;511.0&quot; as=&quot;targetPoint&quot; /&gt;
+            &lt;Array as=&quot;points&quot;&gt;
+              &lt;mxPoint x=&quot;743.0&quot; y=&quot;415.0&quot; /&gt;
+              &lt;mxPoint x=&quot;743.0&quot; y=&quot;511.0&quot; /&gt;
+            &lt;/Array&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;model-to-q4&quot; value=&quot;&quot; style=&quot;edgeStyle=none;rounded=1;arcSize=14;html=1;strokeColor=#C7560A;strokeWidth=1.5;endArrow=block;endFill=1;endSize=9;startArrow=none;startFill=1;startSize=9;dashed=0;exitX=1.0;exitY=0.6284916201117319;exitDx=0;exitDy=0;exitPerimeter=0;entryX=-0.009569377990430622;entryY=0.46017699115044247;entryDx=0;entryDy=0;entryPerimeter=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;shared-mathematical-model&quot; target=&quot;question-4&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;mxPoint x=&quot;675.0&quot; y=&quot;442.0&quot; as=&quot;sourcePoint&quot; /&gt;
+            &lt;mxPoint x=&quot;791.0&quot; y=&quot;639.0&quot; as=&quot;targetPoint&quot; /&gt;
+            &lt;Array as=&quot;points&quot;&gt;
+              &lt;mxPoint x=&quot;722.0&quot; y=&quot;442.0&quot; /&gt;
+              &lt;mxPoint x=&quot;722.0&quot; y=&quot;639.0&quot; /&gt;
+            &lt;/Array&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-93&quot; value=&quot;&quot; style=&quot;ellipse;html=1;fillColor=#087D70;strokeColor=none;strokeWidth=0;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;264&quot; y=&quot;299.5&quot; width=&quot;5&quot; height=&quot;5&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-94&quot; value=&quot;&quot; style=&quot;ellipse;html=1;fillColor=#087D70;strokeColor=none;strokeWidth=0;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;264&quot; y=&quot;406.5&quot; width=&quot;5&quot; height=&quot;5&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;optimized-decision&quot; value=&quot;&quot; style=&quot;group;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;43.0&quot; y=&quot;809.0&quot; width=&quot;115.0&quot; height=&quot;37.0&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-96&quot; value=&quot;&quot; style=&quot;rounded=1;absoluteArcSize=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#666666;strokeWidth=1.2;&quot; vertex=&quot;1&quot; parent=&quot;optimized-decision&quot;&gt;
+          &lt;mxGeometry x=&quot;0.0&quot; y=&quot;0.0&quot; width=&quot;115&quot; height=&quot;37&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-97&quot; value=&quot;&amp;lt;div style=&amp;quot;white-space:nowrap;font-family:Microsoft YaHei;font-size:16.5px;font-weight:600;font-style:normal;line-height:1.2;&amp;quot;&amp;gt;优化决策&amp;lt;/div&amp;gt;&quot; style=&quot;text;html=1;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;spacingTop=0;fontColor=#111111;fontFamily=Microsoft YaHei;fontSize=16.5;fontStyle=1;strokeColor=none;fillColor=none;&quot; vertex=&quot;1&quot; parent=&quot;optimized-decision&quot;&gt;
+          &lt;mxGeometry x=&quot;24.5&quot; y=&quot;8.330000000000041&quot; width=&quot;74.0&quot; height=&quot;19.8&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;actual-execution&quot; value=&quot;&quot; style=&quot;group;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;215.0&quot; y=&quot;809.0&quot; width=&quot;143.0&quot; height=&quot;37.0&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-99&quot; value=&quot;&quot; style=&quot;rounded=1;absoluteArcSize=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#666666;strokeWidth=1.2;&quot; vertex=&quot;1&quot; parent=&quot;actual-execution&quot;&gt;
+          &lt;mxGeometry x=&quot;0.0&quot; y=&quot;0.0&quot; width=&quot;143&quot; height=&quot;37&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-100&quot; value=&quot;&amp;lt;div style=&amp;quot;white-space:nowrap;font-family:Microsoft YaHei;font-size:16.5px;font-weight:600;font-style:normal;line-height:1.2;&amp;quot;&amp;gt;实际逐段执行&amp;lt;/div&amp;gt;&quot; style=&quot;text;html=1;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;spacingTop=0;fontColor=#111111;fontFamily=Microsoft YaHei;fontSize=16.5;fontStyle=1;strokeColor=none;fillColor=none;&quot; vertex=&quot;1&quot; parent=&quot;actual-execution&quot;&gt;
+          &lt;mxGeometry x=&quot;22.0&quot; y=&quot;8.330000000000041&quot; width=&quot;107.0&quot; height=&quot;19.8&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;cash-cost&quot; value=&quot;&quot; style=&quot;group;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;416.0&quot; y=&quot;809.0&quot; width=&quot;131.0&quot; height=&quot;37.0&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-102&quot; value=&quot;&quot; style=&quot;rounded=1;absoluteArcSize=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#666666;strokeWidth=1.2;&quot; vertex=&quot;1&quot; parent=&quot;cash-cost&quot;&gt;
+          &lt;mxGeometry x=&quot;0.0&quot; y=&quot;0.0&quot; width=&quot;131&quot; height=&quot;37&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-103&quot; value=&quot;&amp;lt;div style=&amp;quot;white-space:nowrap;font-family:Microsoft YaHei;font-size:16.5px;font-weight:600;font-style:normal;line-height:1.2;&amp;quot;&amp;gt;现金费用结算&amp;lt;/div&amp;gt;&quot; style=&quot;text;html=1;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;spacingTop=0;fontColor=#111111;fontFamily=Microsoft YaHei;fontSize=16.5;fontStyle=1;strokeColor=none;fillColor=none;&quot; vertex=&quot;1&quot; parent=&quot;cash-cost&quot;&gt;
+          &lt;mxGeometry x=&quot;16.0&quot; y=&quot;8.330000000000041&quot; width=&quot;107.0&quot; height=&quot;19.8&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;feasibility-check&quot; value=&quot;&quot; style=&quot;group;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;604.0&quot; y=&quot;809.0&quot; width=&quot;162.25&quot; height=&quot;37.0&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-105&quot; value=&quot;&quot; style=&quot;rounded=1;absoluteArcSize=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#666666;strokeWidth=1.2;&quot; vertex=&quot;1&quot; parent=&quot;feasibility-check&quot;&gt;
+          &lt;mxGeometry x=&quot;0.0&quot; y=&quot;0.0&quot; width=&quot;160&quot; height=&quot;37&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-106&quot; value=&quot;&amp;lt;div style=&amp;quot;white-space:nowrap;font-family:Microsoft YaHei;font-size:16.5px;font-weight:600;font-style:normal;line-height:1.2;&amp;quot;&amp;gt;可行性与一致性校验&amp;lt;/div&amp;gt;&quot; style=&quot;text;html=1;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;spacingTop=0;fontColor=#111111;fontFamily=Microsoft YaHei;fontSize=16.5;fontStyle=1;strokeColor=none;fillColor=none;&quot; vertex=&quot;1&quot; parent=&quot;feasibility-check&quot;&gt;
+          &lt;mxGeometry x=&quot;5.75&quot; y=&quot;8.330000000000041&quot; width=&quot;156.5&quot; height=&quot;19.8&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;purchase-storage-plan&quot; value=&quot;&quot; style=&quot;group;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;826.0&quot; y=&quot;809.0&quot; width=&quot;157.0&quot; height=&quot;37.0&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-108&quot; value=&quot;&quot; style=&quot;rounded=1;absoluteArcSize=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#666666;strokeWidth=1.2;&quot; vertex=&quot;1&quot; parent=&quot;purchase-storage-plan&quot;&gt;
+          &lt;mxGeometry x=&quot;0.0&quot; y=&quot;0.0&quot; width=&quot;157&quot; height=&quot;37&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-109&quot; value=&quot;&amp;lt;div style=&amp;quot;white-space:nowrap;font-family:Microsoft YaHei;font-size:16.5px;font-weight:600;font-style:normal;line-height:1.2;&amp;quot;&amp;gt;购电与充放电计划&amp;lt;/div&amp;gt;&quot; style=&quot;text;html=1;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;spacingTop=0;fontColor=#111111;fontFamily=Microsoft YaHei;fontSize=16.5;fontStyle=1;strokeColor=none;fillColor=none;&quot; vertex=&quot;1&quot; parent=&quot;purchase-storage-plan&quot;&gt;
+          &lt;mxGeometry x=&quot;12.5&quot; y=&quot;8.330000000000041&quot; width=&quot;140.0&quot; height=&quot;19.8&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;execution-flow-0&quot; value=&quot;&quot; style=&quot;edgeStyle=none;rounded=0;arcSize=14;html=1;strokeColor=#666666;strokeWidth=1.3;endArrow=block;endFill=1;endSize=9;startArrow=none;startFill=1;startSize=9;dashed=0;exitX=1.0434782608695652;exitY=0.4864864864864865;exitDx=0;exitDy=0;exitPerimeter=0;entryX=-0.03496503496503497;entryY=0.4864864864864865;entryDx=0;entryDy=0;entryPerimeter=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;optimized-decision&quot; target=&quot;actual-execution&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;mxPoint x=&quot;163.0&quot; y=&quot;827.0&quot; as=&quot;sourcePoint&quot; /&gt;
+            &lt;mxPoint x=&quot;210.0&quot; y=&quot;827.0&quot; as=&quot;targetPoint&quot; /&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;execution-flow-1&quot; value=&quot;&quot; style=&quot;edgeStyle=none;rounded=0;arcSize=14;html=1;strokeColor=#666666;strokeWidth=1.3;endArrow=block;endFill=1;endSize=9;startArrow=none;startFill=1;startSize=9;dashed=0;exitX=1.034965034965035;exitY=0.4864864864864865;exitDx=0;exitDy=0;exitPerimeter=0;entryX=-0.03816793893129771;entryY=0.4864864864864865;entryDx=0;entryDy=0;entryPerimeter=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;actual-execution&quot; target=&quot;cash-cost&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;mxPoint x=&quot;363.0&quot; y=&quot;827.0&quot; as=&quot;sourcePoint&quot; /&gt;
+            &lt;mxPoint x=&quot;411.0&quot; y=&quot;827.0&quot; as=&quot;targetPoint&quot; /&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;execution-flow-2&quot; value=&quot;&quot; style=&quot;edgeStyle=none;rounded=0;arcSize=14;html=1;strokeColor=#666666;strokeWidth=1.3;endArrow=block;endFill=1;endSize=9;startArrow=none;startFill=1;startSize=9;dashed=0;exitX=1.0381679389312977;exitY=0.4864864864864865;exitDx=0;exitDy=0;exitPerimeter=0;entryX=-0.030816640986132512;entryY=0.4864864864864865;entryDx=0;entryDy=0;entryPerimeter=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;cash-cost&quot; target=&quot;feasibility-check&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;mxPoint x=&quot;552.0&quot; y=&quot;827.0&quot; as=&quot;sourcePoint&quot; /&gt;
+            &lt;mxPoint x=&quot;599.0&quot; y=&quot;827.0&quot; as=&quot;targetPoint&quot; /&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;execution-flow-3&quot; value=&quot;&quot; style=&quot;edgeStyle=none;rounded=0;arcSize=14;html=1;strokeColor=#666666;strokeWidth=1.3;endArrow=block;endFill=1;endSize=9;startArrow=none;startFill=1;startSize=9;dashed=0;exitX=1.0169491525423728;exitY=0.4864864864864865;exitDx=0;exitDy=0;exitPerimeter=0;entryX=-0.03184713375796178;entryY=0.4864864864864865;entryDx=0;entryDy=0;entryPerimeter=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;feasibility-check&quot; target=&quot;purchase-storage-plan&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;mxPoint x=&quot;769.0&quot; y=&quot;827.0&quot; as=&quot;sourcePoint&quot; /&gt;
+            &lt;mxPoint x=&quot;821.0&quot; y=&quot;827.0&quot; as=&quot;targetPoint&quot; /&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-114&quot; value=&quot;&quot; style=&quot;edgeStyle=none;rounded=0;arcSize=14;html=1;strokeColor=#666666;strokeWidth=1.1;endArrow=block;endFill=1;endSize=9;startArrow=none;startFill=1;startSize=9;dashed=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;mxPoint x=&quot;286.0&quot; y=&quot;849.0&quot; as=&quot;sourcePoint&quot; /&gt;
+            &lt;mxPoint x=&quot;286.0&quot; y=&quot;873.0&quot; as=&quot;targetPoint&quot; /&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-115&quot; value=&quot;&amp;lt;div style=&amp;quot;white-space:nowrap;font-family:Microsoft YaHei;font-size:18px;font-weight:600;font-style:normal;line-height:1.2;&amp;quot;&amp;gt;实际负载与电网&amp;lt;/div&amp;gt;&quot; style=&quot;text;html=1;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;spacingTop=0;fontColor=#111111;fontFamily=Microsoft YaHei;fontSize=18;fontStyle=1;strokeColor=none;fillColor=none;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;223.0&quot; y=&quot;880.36&quot; width=&quot;134.0&quot; height=&quot;21.599999999999998&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-116&quot; value=&quot;&quot; style=&quot;edgeStyle=none;rounded=0;arcSize=14;html=1;strokeColor=#666666;strokeWidth=1.1;endArrow=block;endFill=1;endSize=9;startArrow=none;startFill=1;startSize=9;dashed=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;mxPoint x=&quot;286.0&quot; y=&quot;906.0&quot; as=&quot;sourcePoint&quot; /&gt;
+            &lt;mxPoint x=&quot;286.0&quot; y=&quot;921.0&quot; as=&quot;targetPoint&quot; /&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-117&quot; value=&quot;&amp;lt;div style=&amp;quot;white-space:nowrap;font-family:Microsoft YaHei;font-size:17.5px;font-weight:600;font-style:normal;line-height:1.2;&amp;quot;&amp;gt;电池优先响应&amp;lt;/div&amp;gt;&quot; style=&quot;text;html=1;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;spacingTop=0;fontColor=#111111;fontFamily=Microsoft YaHei;fontSize=17.5;fontStyle=1;strokeColor=none;fillColor=none;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;233.5&quot; y=&quot;927.35&quot; width=&quot;113.0&quot; height=&quot;21.0&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-118&quot; value=&quot;&quot; style=&quot;edgeStyle=none;rounded=0;arcSize=14;html=1;strokeColor=#666666;strokeWidth=1.1;endArrow=block;endFill=1;endSize=9;startArrow=none;startFill=1;startSize=9;dashed=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;mxPoint x=&quot;482.0&quot; y=&quot;849.0&quot; as=&quot;sourcePoint&quot; /&gt;
+            &lt;mxPoint x=&quot;482.0&quot; y=&quot;873.0&quot; as=&quot;targetPoint&quot; /&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-119&quot; value=&quot;&amp;lt;div style=&amp;quot;white-space:nowrap;font-family:Microsoft YaHei;font-size:18px;font-weight:600;font-style:normal;line-height:1.2;&amp;quot;&amp;gt;计划购电费&amp;lt;/div&amp;gt;&quot; style=&quot;text;html=1;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;spacingTop=0;fontColor=#111111;fontFamily=Microsoft YaHei;fontSize=18;fontStyle=1;strokeColor=none;fillColor=none;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;437.0&quot; y=&quot;880.36&quot; width=&quot;98.0&quot; height=&quot;21.599999999999998&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-120&quot; value=&quot;&quot; style=&quot;edgeStyle=none;rounded=0;arcSize=14;html=1;strokeColor=#666666;strokeWidth=1.1;endArrow=block;endFill=1;endSize=9;startArrow=none;startFill=1;startSize=9;dashed=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;mxPoint x=&quot;482.0&quot; y=&quot;906.0&quot; as=&quot;sourcePoint&quot; /&gt;
+            &lt;mxPoint x=&quot;482.0&quot; y=&quot;921.0&quot; as=&quot;targetPoint&quot; /&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-121&quot; value=&quot;&amp;lt;div style=&amp;quot;white-space:nowrap;font-family:Microsoft YaHei;font-size:17.5px;font-weight:600;font-style:normal;line-height:1.2;&amp;quot;&amp;gt;5π 紧急购电费&amp;lt;/div&amp;gt;&quot; style=&quot;text;html=1;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;spacingTop=0;fontColor=#111111;fontFamily=Microsoft YaHei;fontSize=17.5;fontStyle=1;strokeColor=none;fillColor=none;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;423.75&quot; y=&quot;927.35&quot; width=&quot;124.5&quot; height=&quot;21.0&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-122&quot; value=&quot;&quot; style=&quot;edgeStyle=none;rounded=0;arcSize=14;html=1;strokeColor=#666666;strokeWidth=1.1;endArrow=block;endFill=1;endSize=9;startArrow=none;startFill=1;startSize=9;dashed=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;mxPoint x=&quot;684.0&quot; y=&quot;849.0&quot; as=&quot;sourcePoint&quot; /&gt;
+            &lt;mxPoint x=&quot;684.0&quot; y=&quot;873.0&quot; as=&quot;targetPoint&quot; /&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-123&quot; value=&quot;&amp;lt;div style=&amp;quot;white-space:nowrap;font-family:Microsoft YaHei;font-size:18px;font-weight:600;font-style:normal;line-height:1.2;&amp;quot;&amp;gt;供需平衡&amp;lt;/div&amp;gt;&quot; style=&quot;text;html=1;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;spacingTop=0;fontColor=#111111;fontFamily=Microsoft YaHei;fontSize=18;fontStyle=1;strokeColor=none;fillColor=none;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;648.0&quot; y=&quot;880.36&quot; width=&quot;80.0&quot; height=&quot;21.599999999999998&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-124&quot; value=&quot;&quot; style=&quot;edgeStyle=none;rounded=0;arcSize=14;html=1;strokeColor=#666666;strokeWidth=1.1;endArrow=block;endFill=1;endSize=9;startArrow=none;startFill=1;startSize=9;dashed=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;mxPoint x=&quot;684.0&quot; y=&quot;906.0&quot; as=&quot;sourcePoint&quot; /&gt;
+            &lt;mxPoint x=&quot;684.0&quot; y=&quot;921.0&quot; as=&quot;targetPoint&quot; /&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-125&quot; value=&quot;&amp;lt;div style=&amp;quot;white-space:nowrap;font-family:Microsoft YaHei;font-size:17.5px;font-weight:600;font-style:normal;line-height:1.2;&amp;quot;&amp;gt;储电量上下界&amp;lt;/div&amp;gt;&quot; style=&quot;text;html=1;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;spacingTop=0;fontColor=#111111;fontFamily=Microsoft YaHei;fontSize=17.5;fontStyle=1;strokeColor=none;fillColor=none;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;631.5&quot; y=&quot;927.35&quot; width=&quot;113.0&quot; height=&quot;21.0&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-126&quot; value=&quot;&quot; style=&quot;edgeStyle=none;rounded=0;arcSize=14;html=1;strokeColor=#666666;strokeWidth=1.1;endArrow=block;endFill=1;endSize=9;startArrow=none;startFill=1;startSize=9;dashed=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;mxPoint x=&quot;905.0&quot; y=&quot;849.0&quot; as=&quot;sourcePoint&quot; /&gt;
+            &lt;mxPoint x=&quot;905.0&quot; y=&quot;873.0&quot; as=&quot;targetPoint&quot; /&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-127&quot; value=&quot;&amp;lt;div style=&amp;quot;white-space:nowrap;font-family:Microsoft YaHei;font-size:18px;font-weight:600;font-style:normal;line-height:1.2;&amp;quot;&amp;gt;储电量轨迹&amp;lt;/div&amp;gt;&quot; style=&quot;text;html=1;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;spacingTop=0;fontColor=#111111;fontFamily=Microsoft YaHei;fontSize=18;fontStyle=1;strokeColor=none;fillColor=none;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;860.0&quot; y=&quot;880.36&quot; width=&quot;98.0&quot; height=&quot;21.599999999999998&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-128&quot; value=&quot;&quot; style=&quot;edgeStyle=none;rounded=0;arcSize=14;html=1;strokeColor=#666666;strokeWidth=1.1;endArrow=block;endFill=1;endSize=9;startArrow=none;startFill=1;startSize=9;dashed=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;mxPoint x=&quot;905.0&quot; y=&quot;906.0&quot; as=&quot;sourcePoint&quot; /&gt;
+            &lt;mxPoint x=&quot;905.0&quot; y=&quot;921.0&quot; as=&quot;targetPoint&quot; /&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;element-129&quot; value=&quot;&amp;lt;div style=&amp;quot;white-space:nowrap;font-family:Microsoft YaHei;font-size:17.5px;font-weight:600;font-style:normal;line-height:1.2;&amp;quot;&amp;gt;成本与紧急购电统计&amp;lt;/div&amp;gt;&quot; style=&quot;text;html=1;whiteSpace=nowrap;overflow=visible;align=left;verticalAlign=middle;spacing=0;spacingTop=0;fontColor=#111111;fontFamily=Microsoft YaHei;fontSize=17.5;fontStyle=1;strokeColor=none;fillColor=none;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;826.25&quot; y=&quot;927.35&quot; width=&quot;165.5&quot; height=&quot;21.0&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+      &lt;/root&gt;
+    &lt;/mxGraphModel&gt;
+  &lt;/diagram&gt;
+&lt;/mxfile&gt;"><title>图2 模型体系架构（按原图重绘）</title><defs><marker id="arrow-087D70" viewBox="0 0 12 10" refX="10.5" refY="5" markerWidth="10" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M 0 0 L 11 5 L 0 10 Z" fill="#087D70"/></marker><marker id="start-087D70" viewBox="0 0 12 10" refX="1" refY="5" markerWidth="10" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M 11 0 L 0 5 L 11 10 Z" fill="#087D70"/></marker><marker id="arrow-C7560A" viewBox="0 0 12 10" refX="10.5" refY="5" markerWidth="10" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M 0 0 L 11 5 L 0 10 Z" fill="#C7560A"/></marker><marker id="start-C7560A" viewBox="0 0 12 10" refX="1" refY="5" markerWidth="10" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M 11 0 L 0 5 L 11 10 Z" fill="#C7560A"/></marker><marker id="arrow-666666" viewBox="0 0 12 10" refX="10.5" refY="5" markerWidth="10" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M 0 0 L 11 5 L 0 10 Z" fill="#666666"/></marker><marker id="start-666666" viewBox="0 0 12 10" refX="1" refY="5" markerWidth="10" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M 11 0 L 0 5 L 11 10 Z" fill="#666666"/></marker></defs>
+<rect x="0" y="0" width="1024" height="1024" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<g id="attachment-1">
+<rect x="35" y="16" width="229" height="111" rx="6" fill="#FAFDFC" stroke="#087D70" stroke-width="1.5"/>
+<text x="46" y="40.5" font-family="Microsoft YaHei" font-size="18.5" font-weight="600" font-style="normal" fill="#087D70" text-anchor="start">1. 附件1：典型日数据</text>
+<text x="47" y="65" font-family="Microsoft YaHei" font-size="18" font-weight="400" font-style="normal" fill="#111111" text-anchor="start">2. 负载</text>
+<text x="112" y="65" font-family="Cambria" font-size="20" font-style="italic" fill="#111111">L</text>
+<text x="123.0" y="69.8" font-family="Cambria" font-size="12.4" fill="#111111">t</text>
+<text x="127.75" y="65" font-family="Cambria" font-size="20" fill="#111111">、</text>
+<text x="47" y="89" font-family="Microsoft YaHei" font-size="18" font-weight="400" font-style="normal" fill="#111111" text-anchor="start">3. 电网</text>
+<text x="112" y="89" font-family="Cambria" font-size="20" font-style="italic" fill="#111111">P</text>
+<text x="123.625" y="93.8" font-family="Cambria" font-size="12.4" fill="#111111">t</text>
+<text x="128.375" y="89" font-family="Cambria" font-size="20" fill="#111111">、</text>
+<text x="47" y="113" font-family="Microsoft YaHei" font-size="18" font-weight="400" font-style="normal" fill="#111111" text-anchor="start">4. 电价</text>
+<text x="112" y="113" font-family="Cambria" font-size="20" font-style="italic" fill="#111111">π</text>
+<text x="124.125" y="117.8" font-family="Cambria" font-size="12.4" fill="#111111">t</text>
+</g>
+<g id="attachment-2">
+<rect x="35" y="147" width="229" height="89" rx="6" fill="#FAFDFC" stroke="#087D70" stroke-width="1.5"/>
+<text x="46" y="170.8" font-family="Microsoft YaHei" font-size="17.8" font-weight="600" font-style="normal" fill="#087D70" text-anchor="start">1. 附件2：全年实测数据</text>
+<text x="47" y="198" font-family="Microsoft YaHei" font-size="18" font-weight="400" font-style="normal" fill="#111111" text-anchor="start">2. 365 天 × 144 段，</text>
+<text x="47" y="223" font-family="Microsoft YaHei" font-size="18" font-weight="400" font-style="normal" fill="#111111" text-anchor="start">3. 负载与电网</text>
+</g>
+<g id="attachment-3">
+<rect x="35" y="256" width="229" height="90" rx="6" fill="#FAFDFC" stroke="#087D70" stroke-width="1.5"/>
+<text x="46" y="280.5" font-family="Microsoft YaHei" font-size="18.5" font-weight="600" font-style="normal" fill="#087D70" text-anchor="start">1. 附件3：电网预报</text>
+<text x="46" y="305.3" font-family="Microsoft YaHei" font-size="14.3" font-weight="400" font-style="normal" fill="#111111" text-anchor="start">2. 0:00、6:00、12:00、18:00</text>
+<text x="47" y="333" font-family="Microsoft YaHei" font-size="18" font-weight="400" font-style="normal" fill="#111111" text-anchor="start">3. 未来 24 小时预报</text>
+</g>
+<g id="attachment-4">
+<rect x="35" y="368" width="229" height="87" rx="6" fill="#FAFDFC" stroke="#087D70" stroke-width="1.5"/>
+<text x="46" y="392.5" font-family="Microsoft YaHei" font-size="18.5" font-weight="600" font-style="normal" fill="#087D70" text-anchor="start">1. 附件4：波动电价</text>
+<text x="47" y="418" font-family="Microsoft YaHei" font-size="18" font-weight="400" font-style="normal" fill="#111111" text-anchor="start">2. 365 天 × 144 段</text>
+<text x="47" y="443" font-family="Microsoft YaHei" font-size="18" font-weight="400" font-style="normal" fill="#111111" text-anchor="start">3. 逐日逐段电价</text>
+</g>
+<g id="storage-parameters">
+<rect x="35" y="474" width="229" height="68" rx="5" fill="#FAFAFA" stroke="#666666" stroke-width="1.3"/>
+<text x="149.5" y="499.5" font-family="Microsoft YaHei" font-size="18.5" font-weight="600" font-style="normal" fill="#111111" text-anchor="middle">储能参数与模型口径</text>
+<text x="69.75" y="528.2" font-family="Cambria" font-size="18.2" font-style="italic" fill="#111111">η</text>
+<text x="79.5" y="528.2" font-family="Cambria" font-size="18.2" fill="#111111">, </text>
+<text x="87.25" y="528.2" font-family="Cambria" font-size="18.2" font-style="italic" fill="#111111">S</text>
+<text x="96.5" y="532.5680000000001" font-family="Cambria" font-size="11.283999999999999" fill="#111111">min</text>
+<text x="115.75" y="528.2" font-family="Cambria" font-size="18.2" fill="#111111">, </text>
+<text x="123.5" y="528.2" font-family="Cambria" font-size="18.2" font-style="italic" fill="#111111">S</text>
+<text x="132.75" y="532.5680000000001" font-family="Cambria" font-size="11.283999999999999" fill="#111111">max</text>
+<text x="153.625" y="528.2" font-family="Cambria" font-size="18.2" fill="#111111">, </text>
+<text x="161.375" y="528.2" font-family="Cambria" font-size="18.2" font-style="italic" fill="#111111">S</text>
+<text x="170.625" y="532.5680000000001" font-family="Cambria" font-size="11.283999999999999" fill="#111111">0</text>
+<text x="177.375" y="528.2" font-family="Cambria" font-size="18.2" fill="#111111">, </text>
+<text x="185.125" y="528.2" font-family="Cambria" font-size="18.2" font-style="italic" fill="#111111">Ē</text>
+<text x="195.5" y="528.2" font-family="Cambria" font-size="18.2" fill="#111111">, </text>
+<text x="203.25" y="528.2" font-family="Cambria" font-size="18.2" font-style="italic" fill="#111111">ρ</text>
+<text x="212.875" y="528.2" font-family="Cambria" font-size="18.2" fill="#111111">, </text>
+<text x="220.625" y="528.2" font-family="Cambria" font-size="18.2" font-style="italic" fill="#111111">λ</text>
+</g>
+<g id="time-and-forecast-preparation">
+<rect x="12" y="582" width="418" height="143" rx="6" fill="#FAFDFC" stroke="#087D70" stroke-width="1.5"/>
+<text x="221" y="610" font-family="Microsoft YaHei" font-size="19" font-weight="600" font-style="normal" fill="#087D70" text-anchor="middle">时间离散与预测构造</text>
+<rect x="18" y="629" width="84" height="78" rx="6" fill="#FFFFFF" stroke="#087D70" stroke-width="1.3"/>
+<text x="60.0" y="653.2" font-family="Microsoft YaHei" font-size="13.2" font-weight="600" font-style="normal" fill="#111111" text-anchor="middle">10 分钟离散</text>
+<text x="60.0" y="693" font-family="Microsoft YaHei" font-size="17" font-weight="600" font-style="normal" fill="#111111" text-anchor="middle">144 段/日</text>
+<rect x="124" y="629" width="92" height="78" rx="6" fill="#FFFFFF" stroke="#087D70" stroke-width="1.3"/>
+<text x="170.0" y="653.2" font-family="Microsoft YaHei" font-size="13.2" font-weight="600" font-style="normal" fill="#111111" text-anchor="middle">历史信息筛选</text>
+<text x="170.0" y="693" font-family="Microsoft YaHei" font-size="17" font-weight="600" font-style="normal" fill="#111111" text-anchor="middle">同型最近日</text>
+<rect x="235" y="629" width="85" height="78" rx="6" fill="#FFFFFF" stroke="#087D70" stroke-width="1.3"/>
+<text x="277.5" y="652.8333333333334" font-family="Microsoft YaHei" font-size="12.833333333333334" font-weight="600" font-style="normal" fill="#111111" text-anchor="middle">节点预报融合</text>
+<text x="277.5" y="693" font-family="Microsoft YaHei" font-size="17" font-weight="600" font-style="normal" fill="#111111" text-anchor="middle">官方预报</text>
+<rect x="337" y="629" width="87" height="78" rx="6" fill="#FFFFFF" stroke="#087D70" stroke-width="1.3"/>
+<text x="380.5" y="651.2857142857143" font-family="Microsoft YaHei" font-size="11.285714285714286" font-weight="600" font-style="normal" fill="#111111" text-anchor="middle">状态与价格对齐</text>
+<text x="380.5" y="693" font-family="Microsoft YaHei" font-size="17" font-weight="600" font-style="normal" fill="#111111" text-anchor="middle">节点实测</text>
+<path d="M 102.0 661.0 L 122.0 661.0" fill="none" stroke="#087D70" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-087D70)"/>
+<path d="M 216.0 661.0 L 233.0 661.0" fill="none" stroke="#087D70" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-087D70)"/>
+<path d="M 320.0 661.0 L 335.0 661.0" fill="none" stroke="#087D70" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-087D70)"/>
+</g>
+<g id="shared-mathematical-model">
+<rect x="431" y="217" width="244" height="358" rx="8" fill="#FCFCFF" stroke="#142E80" stroke-width="1.8"/>
+<text x="553" y="246" font-family="Microsoft YaHei" font-size="20" font-weight="600" font-style="normal" fill="#142E80" text-anchor="middle">共享数学模型</text>
+<text x="462" y="281.5" font-family="Cambria" font-size="21.5" font-style="italic" fill="#111111">g</text>
+<text x="473.75" y="286.66" font-family="Cambria" font-size="13.33" fill="#111111">t</text>
+<text x="478.75" y="281.5" font-family="Cambria" font-size="21.5" fill="#111111"> + </text>
+<text x="500.125" y="281.5" font-family="Cambria" font-size="21.5" font-style="italic" fill="#111111">P</text>
+<text x="512.5" y="286.66" font-family="Cambria" font-size="13.33" fill="#111111">t</text>
+<text x="517.5" y="281.5" font-family="Cambria" font-size="21.5" fill="#111111"> + </text>
+<text x="538.875" y="281.5" font-family="Cambria" font-size="21.5" font-style="italic" fill="#111111">u</text>
+<text x="550.875" y="286.66" font-family="Cambria" font-size="13.33" fill="#111111">t</text>
+<text x="555.875" y="281.5" font-family="Cambria" font-size="21.5" fill="#111111"> − </text>
+<text x="577.25" y="281.5" font-family="Cambria" font-size="21.5" font-style="italic" fill="#111111">c</text>
+<text x="587.125" y="286.66" font-family="Cambria" font-size="13.33" fill="#111111">t</text>
+<text x="592.125" y="281.5" font-family="Cambria" font-size="21.5" fill="#111111"> ≥ </text>
+<text x="613.5" y="281.5" font-family="Cambria" font-size="21.5" font-style="italic" fill="#111111">L</text>
+<text x="625.25" y="286.66" font-family="Cambria" font-size="13.33" fill="#111111">t</text>
+<text x="462" y="320.5" font-family="Cambria" font-size="21.5" font-style="italic" fill="#111111">S</text>
+<text x="472.875" y="325.66" font-family="Cambria" font-size="13.33" fill="#111111">t</text>
+<text x="477.875" y="320.5" font-family="Cambria" font-size="21.5" fill="#111111"> = </text>
+<text x="499.25" y="320.5" font-family="Cambria" font-size="21.5" font-style="italic" fill="#111111">S</text>
+<text x="510.125" y="325.66" font-family="Cambria" font-size="13.33" fill="#111111">t−1</text>
+<text x="529.875" y="320.5" font-family="Cambria" font-size="21.5" fill="#111111"> + </text>
+<text x="551.25" y="320.5" font-family="Cambria" font-size="21.5" font-style="italic" fill="#111111">η</text>
+<text x="562.75" y="320.5" font-family="Cambria" font-size="21.5" font-style="italic" fill="#111111">c</text>
+<text x="572.625" y="325.66" font-family="Cambria" font-size="13.33" fill="#111111">t</text>
+<text x="577.625" y="320.5" font-family="Cambria" font-size="21.5" fill="#111111"> − </text>
+<text x="601.5" y="311.47" font-family="Cambria" font-size="17.845" font-style="italic" fill="#111111">u</text>
+<text x="611.625" y="315.75280000000004" font-family="Cambria" font-size="11.063899999999999" fill="#111111">t</text>
+<text x="603.9375" y="332.11" font-family="Cambria" font-size="17.845" font-style="italic" fill="#111111">η</text>
+<path d="M 599.0 315.77 H 618.375" stroke="#111111" stroke-width="1"/>
+<text x="462" y="359.5" font-family="Cambria" font-size="21.5" font-style="italic" fill="#111111">S</text>
+<text x="472.875" y="364.66" font-family="Cambria" font-size="13.33" fill="#111111">min</text>
+<text x="495.75" y="359.5" font-family="Cambria" font-size="21.5" fill="#111111"> ≤ </text>
+<text x="517.125" y="359.5" font-family="Cambria" font-size="21.5" font-style="italic" fill="#111111">S</text>
+<text x="528.0" y="364.66" font-family="Cambria" font-size="13.33" fill="#111111">t</text>
+<text x="533.0" y="359.5" font-family="Cambria" font-size="21.5" fill="#111111"> ≤ </text>
+<text x="554.375" y="359.5" font-family="Cambria" font-size="21.5" font-style="italic" fill="#111111">S</text>
+<text x="565.25" y="364.66" font-family="Cambria" font-size="13.33" fill="#111111">max</text>
+<text x="462" y="392.5" font-family="Cambria" font-size="21.5" fill="#111111">0 ≤ </text>
+<text x="495.25" y="392.5" font-family="Cambria" font-size="21.5" font-style="italic" fill="#111111">c</text>
+<text x="505.125" y="397.66" font-family="Cambria" font-size="13.33" fill="#111111">t</text>
+<text x="510.125" y="392.5" font-family="Cambria" font-size="21.5" fill="#111111">, </text>
+<text x="519.25" y="392.5" font-family="Cambria" font-size="21.5" font-style="italic" fill="#111111">u</text>
+<text x="531.25" y="397.66" font-family="Cambria" font-size="13.33" fill="#111111">t</text>
+<text x="536.25" y="392.5" font-family="Cambria" font-size="21.5" fill="#111111"> ≤ </text>
+<text x="557.625" y="392.5" font-family="Cambria" font-size="21.5" font-style="italic" fill="#111111">Ē</text>
+<text x="462" y="424.5" font-family="Cambria" font-size="21.5" font-style="italic" fill="#111111">g</text>
+<text x="473.75" y="429.66" font-family="Cambria" font-size="13.33" fill="#111111">t</text>
+<text x="478.75" y="424.5" font-family="Cambria" font-size="21.5" fill="#111111">, </text>
+<text x="487.875" y="424.5" font-family="Cambria" font-size="21.5" font-style="italic" fill="#111111">c</text>
+<text x="497.75" y="429.66" font-family="Cambria" font-size="13.33" fill="#111111">t</text>
+<text x="502.75" y="424.5" font-family="Cambria" font-size="21.5" fill="#111111">, </text>
+<text x="511.875" y="424.5" font-family="Cambria" font-size="21.5" font-style="italic" fill="#111111">u</text>
+<text x="523.875" y="429.66" font-family="Cambria" font-size="13.33" fill="#111111">t</text>
+<text x="528.875" y="424.5" font-family="Cambria" font-size="21.5" fill="#111111"> ≥ 0</text>
+<rect x="448" y="447" width="216" height="49" rx="6" fill="#FFFFFF" stroke="#142E80" stroke-width="1.5"/>
+<text x="449.875" y="475" font-family="Cambria" font-size="17" fill="#111111">min </text>
+<text x="482.0" y="475" font-family="Cambria" font-size="17" font-style="italic" fill="#111111">∑</text>
+<text x="496.5" y="479.08" font-family="Cambria" font-size="10.54" fill="#111111">t</text>
+<text x="500.5" y="475" font-family="Cambria" font-size="17" font-style="italic" fill="#111111">π</text>
+<text x="510.875" y="479.08" font-family="Cambria" font-size="10.54" fill="#111111">t</text>
+<text x="514.875" y="475" font-family="Cambria" font-size="17" font-style="italic" fill="#111111">g</text>
+<text x="524.25" y="479.08" font-family="Cambria" font-size="10.54" fill="#111111">t</text>
+<text x="528.25" y="475" font-family="Cambria" font-size="17" fill="#111111"> − </text>
+<text x="545.125" y="475" font-family="Cambria" font-size="17" font-style="italic" fill="#111111">λ</text>
+<text x="553.125" y="475" font-family="Cambria" font-size="17" font-style="italic" fill="#111111">S</text>
+<text x="561.75" y="479.08" font-family="Cambria" font-size="10.54" fill="#111111">T</text>
+<text x="568.5" y="475" font-family="Cambria" font-size="17" fill="#111111"> + </text>
+<text x="585.375" y="475" font-family="Cambria" font-size="17" font-style="italic" fill="#111111">ε</text>
+<text x="592.75" y="475" font-family="Cambria" font-size="17" font-style="italic" fill="#111111">∑</text>
+<text x="606.75" y="475" font-family="Cambria" font-size="17" fill="#111111">(</text>
+<text x="613.25" y="475" font-family="Cambria" font-size="17" font-style="italic" fill="#111111">c</text>
+<text x="621.125" y="479.08" font-family="Cambria" font-size="10.54" fill="#111111">t</text>
+<text x="625.125" y="475" font-family="Cambria" font-size="17" fill="#111111"> + </text>
+<text x="642.0" y="475" font-family="Cambria" font-size="17" font-style="italic" fill="#111111">u</text>
+<text x="651.625" y="479.08" font-family="Cambria" font-size="10.54" fill="#111111">t</text>
+<text x="655.625" y="475" font-family="Cambria" font-size="17" fill="#111111">)</text>
+<text x="553" y="533.5" font-family="Microsoft YaHei" font-size="18.5" font-weight="600" font-style="normal" fill="#111111" text-anchor="middle">前缀和减少状态变量</text>
+<text x="553" y="561.5" font-family="Microsoft YaHei" font-size="18.5" font-weight="600" font-style="normal" fill="#111111" text-anchor="middle">约束 → 求解</text>
+</g>
+<g id="question-1">
+<rect x="793" y="47" width="209" height="108" rx="7" fill="#FFFCF7" stroke="#C7560A" stroke-width="1.4"/>
+<text x="897.5" y="73.5" font-family="Microsoft YaHei" font-size="18.5" font-weight="600" font-style="normal" fill="#C7560A" text-anchor="middle">问题一：确定性基准</text>
+<text x="836" y="113" font-family="Cambria" font-size="23" font-style="italic" fill="#111111">S</text>
+<text x="847.625" y="118.52" font-family="Cambria" font-size="14.26" fill="#111111">T</text>
+<text x="856.625" y="113" font-family="Cambria" font-size="23" fill="#111111"> = </text>
+<text x="879.625" y="113" font-family="Cambria" font-size="23" font-style="italic" fill="#111111">S</text>
+<text x="891.25" y="118.52" font-family="Cambria" font-size="14.26" fill="#111111">0</text>
+<text x="836" y="144" font-family="Cambria" font-size="22" font-style="italic" fill="#111111">g</text>
+<text x="848.0" y="149.28" font-family="Cambria" font-size="13.64" fill="#111111">t</text>
+<text x="853.125" y="144" font-family="Cambria" font-size="22" fill="#111111">,  </text>
+<text x="867.375" y="144" font-family="Cambria" font-size="22" font-style="italic" fill="#111111">c</text>
+<text x="877.375" y="149.28" font-family="Cambria" font-size="13.64" fill="#111111">t</text>
+<text x="882.5" y="144" font-family="Cambria" font-size="22" fill="#111111">,  </text>
+<text x="896.75" y="144" font-family="Cambria" font-size="22" font-style="italic" fill="#111111">u</text>
+<text x="909.0" y="149.28" font-family="Cambria" font-size="13.64" fill="#111111">t</text>
+<text x="914.125" y="144" font-family="Cambria" font-size="22" fill="#111111">,  </text>
+<text x="928.375" y="144" font-family="Cambria" font-size="22" font-style="italic" fill="#111111">S</text>
+<text x="939.5" y="149.28" font-family="Cambria" font-size="13.64" fill="#111111">t</text>
+</g>
+<g id="question-2">
+<rect x="793" y="206" width="209" height="110" rx="7" fill="#FFFCF7" stroke="#C7560A" stroke-width="1.4"/>
+<text x="897.5" y="232.5" font-family="Microsoft YaHei" font-size="18.5" font-weight="600" font-style="normal" fill="#C7560A" text-anchor="middle">问题二：逐日计划</text>
+<text x="834" y="268.5" font-family="Microsoft YaHei" font-size="18.5" font-weight="600" font-style="normal" fill="#111111" text-anchor="start">双侧备用裕度</text>
+<text x="957" y="271" font-family="Cambria" font-size="22" font-style="italic" fill="#111111">ρ</text>
+<text x="897.5" y="298" font-family="Microsoft YaHei" font-size="19" font-weight="600" font-style="normal" fill="#111111" text-anchor="middle">全年逐日计划</text>
+</g>
+<g id="question-3">
+<rect x="793" y="361" width="209" height="177" rx="7" fill="#FFFCF7" stroke="#C7560A" stroke-width="1.4"/>
+<text x="897.5" y="387.5" font-family="Microsoft YaHei" font-size="18.5" font-weight="600" font-style="normal" fill="#C7560A" text-anchor="middle">问题三：滚动修正</text>
+<text x="835" y="429.5" font-family="Microsoft YaHei" font-size="18.5" font-weight="600" font-style="normal" fill="#111111" text-anchor="start">0:00 建立</text>
+<text x="923" y="430" font-family="Cambria" font-size="23" font-style="italic" fill="#111111">g</text>
+<text x="935.5" y="419.42" font-family="Cambria" font-size="14.26" fill="#111111">0</text>
+<text x="835" y="465" font-family="Cambria" font-size="23" font-style="italic" fill="#111111">g̃</text>
+<text x="847.0" y="465" font-family="Cambria" font-size="23" fill="#111111">,  </text>
+<text x="862.0" y="465" font-family="Cambria" font-size="23" font-style="italic" fill="#111111">e</text>
+<text x="873.0" y="454.42" font-family="Cambria" font-size="14.26" fill="#111111">ct</text>
+<text x="897.5" y="519" font-family="Microsoft YaHei" font-size="19" font-weight="600" font-style="normal" fill="#111111" text-anchor="middle">已执行时段锁定</text>
+</g>
+<g id="question-4">
+<rect x="793" y="587" width="209" height="113" rx="7" fill="#FFFCF7" stroke="#C7560A" stroke-width="1.4"/>
+<text x="897.5" y="613.5" font-family="Microsoft YaHei" font-size="18.5" font-weight="600" font-style="normal" fill="#C7560A" text-anchor="middle">问题四：电价情景</text>
+<text x="897.5" y="657" font-family="Microsoft YaHei" font-size="19" font-weight="600" font-style="normal" fill="#111111" text-anchor="middle">替换固定电价</text>
+<text x="897.5" y="686" font-family="Microsoft YaHei" font-size="19" font-weight="600" font-style="normal" fill="#111111" text-anchor="middle">成本和轨迹</text>
+</g>
+<path d="M 264.0 71.0 L 361.0 71.0 Q 375.0 71.0 375.0 85.0 L 375.0 276.0 Q 375.0 290.0 389.0 290.0 L 429.0 290.0" fill="none" stroke="#087D70" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-087D70)"/>
+<path d="M 264.0 192.0 L 338.0 192.0 Q 352.0 192.0 352.0 206.0 L 352.0 347.0 Q 352.0 361.0 366.0 361.0 L 429.0 361.0" fill="none" stroke="#087D70" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-087D70)"/>
+<path d="M 267.0 302.0 L 352.5 302.0 Q 354.0 302.0 354.0 303.5 L 354.0 303.5 Q 354.0 305.0 355.5 305.0 L 429.0 305.0" fill="none" stroke="#087D70" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-087D70)" stroke-dasharray="6 7"/>
+<path d="M 267.0 409.0 L 429.0 409.0" fill="none" stroke="#087D70" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-087D70)" stroke-dasharray="6 7"/>
+<path d="M 380.0 629.0 L 380.0 496.0 Q 380.0 482.0 394.0 482.0 L 429.0 482.0" fill="none" stroke="#087D70" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-087D70)"/>
+<path d="M 675.0 388.0 L 708.0 388.0 Q 722.0 388.0 722.0 374.0 L 722.0 115.0 Q 722.0 101.0 736.0 101.0 L 791.0 101.0" fill="none" stroke="#C7560A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-C7560A)"/>
+<path d="M 722.0 280.0 L 791.0 280.0" fill="none" stroke="#C7560A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-C7560A)"/>
+<path d="M 722.0 249.0 L 791.0 249.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-666666)" stroke-dasharray="6 7"/>
+<path d="M 675.0 415.0 L 729.0 415.0 Q 743.0 415.0 743.0 429.0 L 743.0 497.0 Q 743.0 511.0 757.0 511.0 L 791.0 511.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-666666)" stroke-dasharray="6 7"/>
+<path d="M 675.0 442.0 L 708.0 442.0 Q 722.0 442.0 722.0 456.0 L 722.0 625.0 Q 722.0 639.0 736.0 639.0 L 791.0 639.0" fill="none" stroke="#C7560A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-C7560A)"/>
+<ellipse cx="266.5" cy="302.0" rx="2.5" ry="2.5" fill="#087D70" stroke="none" stroke-width="0"/>
+<ellipse cx="266.5" cy="409.0" rx="2.5" ry="2.5" fill="#087D70" stroke="none" stroke-width="0"/>
+<g id="optimized-decision">
+<rect x="43" y="809" width="115" height="37" rx="5" fill="#FAFAFA" stroke="#666666" stroke-width="1.2"/>
+<text x="100.5" y="833.5" font-family="Microsoft YaHei" font-size="16.5" font-weight="600" font-style="normal" fill="#111111" text-anchor="middle">优化决策</text>
+</g>
+<g id="actual-execution">
+<rect x="215" y="809" width="143" height="37" rx="5" fill="#FAFAFA" stroke="#666666" stroke-width="1.2"/>
+<text x="286.5" y="833.5" font-family="Microsoft YaHei" font-size="16.5" font-weight="600" font-style="normal" fill="#111111" text-anchor="middle">实际逐段执行</text>
+</g>
+<g id="cash-cost">
+<rect x="416" y="809" width="131" height="37" rx="5" fill="#FAFAFA" stroke="#666666" stroke-width="1.2"/>
+<text x="481.5" y="833.5" font-family="Microsoft YaHei" font-size="16.5" font-weight="600" font-style="normal" fill="#111111" text-anchor="middle">现金费用结算</text>
+</g>
+<g id="feasibility-check">
+<rect x="604" y="809" width="160" height="37" rx="5" fill="#FAFAFA" stroke="#666666" stroke-width="1.2"/>
+<text x="684.0" y="833.5" font-family="Microsoft YaHei" font-size="16.5" font-weight="600" font-style="normal" fill="#111111" text-anchor="middle">可行性与一致性校验</text>
+</g>
+<g id="purchase-storage-plan">
+<rect x="826" y="809" width="157" height="37" rx="5" fill="#FAFAFA" stroke="#666666" stroke-width="1.2"/>
+<text x="904.5" y="833.5" font-family="Microsoft YaHei" font-size="16.5" font-weight="600" font-style="normal" fill="#111111" text-anchor="middle">购电与充放电计划</text>
+</g>
+<path d="M 163.0 827.0 L 210.0 827.0" fill="none" stroke="#666666" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-666666)"/>
+<path d="M 363.0 827.0 L 411.0 827.0" fill="none" stroke="#666666" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-666666)"/>
+<path d="M 552.0 827.0 L 599.0 827.0" fill="none" stroke="#666666" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-666666)"/>
+<path d="M 769.0 827.0 L 821.0 827.0" fill="none" stroke="#666666" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-666666)"/>
+<path d="M 286.0 849.0 L 286.0 873.0" fill="none" stroke="#666666" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-666666)"/>
+<text x="286" y="898" font-family="Microsoft YaHei" font-size="18" font-weight="600" font-style="normal" fill="#111111" text-anchor="middle">实际负载与电网</text>
+<path d="M 286.0 906.0 L 286.0 921.0" fill="none" stroke="#666666" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-666666)"/>
+<text x="286" y="944.5" font-family="Microsoft YaHei" font-size="17.5" font-weight="600" font-style="normal" fill="#111111" text-anchor="middle">电池优先响应</text>
+<path d="M 482.0 849.0 L 482.0 873.0" fill="none" stroke="#666666" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-666666)"/>
+<text x="482" y="898" font-family="Microsoft YaHei" font-size="18" font-weight="600" font-style="normal" fill="#111111" text-anchor="middle">计划购电费</text>
+<path d="M 482.0 906.0 L 482.0 921.0" fill="none" stroke="#666666" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-666666)"/>
+<text x="482" y="944.5" font-family="Microsoft YaHei" font-size="17.5" font-weight="600" font-style="normal" fill="#111111" text-anchor="middle">5π 紧急购电费</text>
+<path d="M 684.0 849.0 L 684.0 873.0" fill="none" stroke="#666666" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-666666)"/>
+<text x="684" y="898" font-family="Microsoft YaHei" font-size="18" font-weight="600" font-style="normal" fill="#111111" text-anchor="middle">供需平衡</text>
+<path d="M 684.0 906.0 L 684.0 921.0" fill="none" stroke="#666666" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-666666)"/>
+<text x="684" y="944.5" font-family="Microsoft YaHei" font-size="17.5" font-weight="600" font-style="normal" fill="#111111" text-anchor="middle">储电量上下界</text>
+<path d="M 905.0 849.0 L 905.0 873.0" fill="none" stroke="#666666" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-666666)"/>
+<text x="905" y="898" font-family="Microsoft YaHei" font-size="18" font-weight="600" font-style="normal" fill="#111111" text-anchor="middle">储电量轨迹</text>
+<path d="M 905.0 906.0 L 905.0 921.0" fill="none" stroke="#666666" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-666666)"/>
+<text x="905" y="944.5" font-family="Microsoft YaHei" font-size="17.5" font-weight="600" font-style="normal" fill="#111111" text-anchor="middle">成本与紧急购电统计</text>
+</svg>

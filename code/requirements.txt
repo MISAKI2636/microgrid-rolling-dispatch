@@ -1,0 +1,6 @@
+# 2026 高教社杯 C 题「微网与外部电网电力调控策略」计算环境
+# 实测运行环境：Python 3.11.9（Windows）。版本按实际执行版本钉住，便于复现。
+numpy==2.4.6
+scipy==1.17.1          # linprog(method='highs')：四问全部为线性规划
+pandas==2.3.3          # 附件读入与 result*.xlsx 交付表写出
+openpyxl==3.1.5        # pandas 的 .xlsx 读写引擎（模板列标签原样回写）

@@ -1,0 +1,67 @@
+% purpose: 读者应能读出问题三调整成本 phi_t 的分段线性结构，以及它与对称 l1 惩罚的等价关系
+% topology: geometry（坐标即函数折点与斜率的真实几何，非流程框图）
+% style_family: U1 函数示意；annotation_policy: minimal；result_policy: symbolic
+% print_mode: grayscale（mono 口径：纯黑白，靠线型与线宽区分，不使用任何彩色）
+% MH-TIKZ-ABSOLUTE-OK: 坐标对应 MODELING_REPORT §7.2 的折点位置与两侧斜率 0.5/1.5
+\documentclass[border=4pt]{standalone}
+\usepackage{ctex}
+\usepackage{amsmath}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
+% 下标随正文缩到 6pt 以下会低于可读下限，这里把 \small 档的角标尺寸抬到 8.5pt
+\DeclareMathSizes{9.03374}{9.03374}{8.5}{8.5}
+
+\begin{document}
+% 画布单位 = 1.891 cm/格（标称 cm 坐标 × 1.891，使原生宽度=论文插入宽度，标签保持 9pt）；横轴 g^0_t 处折点取 3.0cm，纵轴 pi_t g^0_t 取 2.4cm
+% 左支斜率 0.5 pi_t、右支斜率 1.5 pi_t，与正文 phi_t 表达式逐项一致
+\adjustbox{max width=\textwidth}{%
+\begin{tikzpicture}[x=1.891cm,y=1.891cm,
+  ax/.style={-{Stealth[length=5pt]},line width=.5pt,black},
+  fun/.style={line width=1.1pt,black},
+  base/.style={line width=.7pt,black,dash pattern=on 3.5pt off 2pt},
+  gui/.style={line width=.45pt,black,dash pattern=on 2pt off 2pt},
+  tag/.style={inner sep=1.5pt,font=\small},
+  onfig/.style={inner sep=1.5pt,font=\small,fill=white,text=black}]
+
+% ---- 对称基准 pi_t \tilde g_t：与折线的竖直间距就是 0.5 pi_t |\tilde g_t - g^0_t| ----
+\draw[base] (0,0) -- (4.8,3.84);
+
+% ---- 分段线性调整成本：左支缓、右支陡，折点在 \tilde g_t = g^0_t ----
+\draw[fun] (0,1.2) -- (3.0,2.4) -- (4.8,4.8);
+
+% ---- 折点定位辅助线 ----
+\draw[gui] (3.0,0) -- (3.0,2.4);
+
+% ---- 坐标轴 ----
+\draw[ax] (0,0) -- (5.30,0);
+\draw[ax] (0,0) -- (0,5.20);
+\node[tag] at (5.30,-0.30) {$\tilde g_t$};
+\node[tag] at (-0.45,5.20) {$\phi_t$};
+\node[tag] at (-0.28,-0.28) {$O$};
+
+% ---- 刻度：折点横坐标与两个关键纵截距 ----
+\draw[line width=.5pt] (3.0,0) -- (3.0,-0.10);
+\node[tag] at (3.0,-0.30) {$g^0_t$};
+\draw[line width=.5pt] (0,1.2) -- (-0.10,1.2);
+\node[tag] at (-0.95,1.2) {$0.5\pi_t g^0_t$};
+\draw[line width=.5pt] (0,2.4) -- (-0.10,2.4);
+\node[tag] at (-0.77,2.4) {$\pi_t g^0_t$};
+
+% ---- 两支斜率（域内加白底，避免被折线与基准线切断）----
+\node[onfig] at (1.45,2.15) {斜率 $0.5\pi_t$};
+\node[onfig] at (4.05,4.60) {斜率 $1.5\pi_t$};
+
+% ---- 折点 ----
+\fill[black] (3.0,2.4) circle (1.6pt);
+
+% ---- 竖直间距即对称 l1 惩罚项 ----
+\draw[{Stealth[length=4pt]}-{Stealth[length=4pt]},line width=.7pt] (4.35,3.48) -- (4.35,4.02);
+\draw[line width=.4pt] (4.42,3.75) -- (5.30,3.25);
+\node[tag,anchor=west] at (5.40,3.25) {$0.5\pi_t|g^0_t-\tilde g_t|$};
+
+% ---- 基准线标注 ----
+\draw[line width=.4pt] (4.72,3.78) -- (5.30,4.05);
+\node[tag,anchor=west] at (5.40,4.05) {$\pi_t\tilde g_t$};
+\end{tikzpicture}
+}%
+\end{document}

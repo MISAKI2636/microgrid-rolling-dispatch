@@ -30,3 +30,13 @@ experiments.md
 *.npz
 *.npy
 *.xls
+
+/figures/*.json
+/figures/*.pdf
+/figures/*.png
+/figures/*.tsv
+/figures/TABLE_*.tex
+/reports/
+/diagrams/*/*.png
+/diagrams/*/*.json
+node_modules/

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh"><head><meta charset="utf-8"><style>
+html,body{margin:0;padding:0;width:fit-content;height:fit-content;background:transparent}
+.fig,.fig *{font-family:"Times New Roman","SimSun","Songti SC","Microsoft YaHei",serif;
+  -webkit-font-smoothing:antialiased;box-sizing:border-box;font-style:normal}
+.fig{width:fit-content;height:fit-content;background:transparent;
+  padding:16px 22px;display:flex;align-items:stretch;gap:12px;
+  --edge:#000;--txt:#000}
+/* INK=2：无文字窄条纹作推进主轴（唯一底纹处，绝不垫在文字后） */
+.rail{flex:none;width:7px;
+  background-image:repeating-linear-gradient(45deg,#000 0 .6px,transparent .6px 5px)}
+.stack{display:flex;flex-direction:column;gap:13px}
+/* SPINE=3 分区边框 + STGPOS=1 上方横线 + LABELPOS=2 行首内联签 */
+.band{width:652px;border:1px solid var(--edge);background:#fff}
+.bh{padding:4px 11px;border-bottom:1px solid var(--edge)}
+.bt{font-size:15px;font-weight:700;letter-spacing:.14em;color:var(--txt);line-height:1.4}
+.bb{padding:10px 11px}
+.g4{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:10px;align-items:stretch}
+.g3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;align-items:stretch}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:stretch}
+/* ARROW=3 chevron 分隔：四问递进用纯 CSS 折角表达继承方向（无文字、细线） */
+.gq{display:grid;grid-template-columns:1fr 15px 1fr 15px 1fr 15px 1fr;align-items:stretch}
+.cv{display:flex;align-items:center;justify-content:center}
+.cv b{display:block;width:6px;height:6px;
+  border-top:1.5px solid var(--edge);border-right:1.5px solid var(--edge);
+  transform:rotate(45deg)}
+/* C 族：白底、纯黑细边、直角、零彩色 */
+.n{border:1px solid var(--edge);background:#fff;color:var(--txt);
+  padding:6px 8px;font-size:15px;font-weight:500;line-height:1.36;text-align:center;
+  width:auto;min-width:0;display:flex;flex-direction:column;justify-content:center}
+.n.sup{border:1px dashed var(--edge)}          /* SUPPORT=1 白底虚线边 */
+.n.focus{border-top:2px solid var(--edge);font-weight:700}  /* FOCUSBY=1 唯一焦点顶横条 */
+.k{display:block;font-weight:700}
+</style></head><body>
+<div class="fig" data-mh-palette="mono" data-mh-quality="roadmap-v2">
+  <div class="rail"></div>
+  <div class="stack">
+
+    <div class="band">
+      <div class="bh"><span class="bt" data-mh-role="stage">1　输入数据</span></div>
+      <div class="bb"><div class="g4">
+        <div class="n sup" data-mh-node="true" data-mh-role="input" data-mh-row="1"><span class="k">附件1</span>平均日剖面</div>
+        <div class="n sup" data-mh-node="true" data-mh-role="input" data-mh-row="1"><span class="k">附件2</span>全年负载与光伏</div>
+        <div class="n sup" data-mh-node="true" data-mh-role="input" data-mh-row="1"><span class="k">附件3</span>四时刻整点预报</div>
+        <div class="n sup" data-mh-node="true" data-mh-role="input" data-mh-row="1"><span class="k">附件4</span>逐日波动电价</div>
+      </div></div>
+    </div>
+
+    <div class="band">
+      <div class="bh"><span class="bt" data-mh-role="stage">2　共享建模内核</span></div>
+      <div class="bb"><div class="g3">
+        <div class="n focus" data-mh-node="true" data-mh-focus="true" data-mh-row="2"><span class="k">母线电量守恒</span>购电+光伏+放电−充电 ≥ 负载</div>
+        <div class="n" data-mh-node="true" data-mh-row="2"><span class="k">前缀和消元</span>储电量界化为不等式</div>
+        <div class="n" data-mh-node="true" data-mh-row="2"><span class="k">通量正则 ε</span>排除同时充放顶点</div>
+      </div></div>
+    </div>
+
+    <div class="band">
+      <div class="bh"><span class="bt" data-mh-role="stage">3　预测子模型</span></div>
+      <div class="bb"><div class="g2">
+        <div class="n" data-mh-node="true" data-mh-row="3"><span class="k">负载</span>按日型分层，取同型最近一日</div>
+        <div class="n" data-mh-node="true" data-mh-row="3"><span class="k">光伏</span>三日持续与官方预报凸组合</div>
+      </div></div>
+    </div>
+
+    <div class="band">
+      <div class="bh"><span class="bt" data-mh-role="stage">4　四问递进</span></div>
+      <div class="bb"><div class="gq">
+        <div class="n" data-mh-node="true" data-mh-row="4"><span class="k">问题一</span>平均日确定性规划，日周期闭合</div>
+        <div class="cv"><b></b></div>
+        <div class="n" data-mh-node="true" data-mh-row="4"><span class="k">问题二</span>全年状态链，双侧裕度 ρ 与水价 λ</div>
+        <div class="cv"><b></b></div>
+        <div class="n" data-mh-node="true" data-mh-row="4"><span class="k">问题三</span>四节点滚动重优化，罚项对称化</div>
+        <div class="cv"><b></b></div>
+        <div class="n" data-mh-node="true" data-mh-row="4"><span class="k">问题四</span>波动电价下重解二、三问</div>
+      </div></div>
+    </div>
+
+    <div class="band">
+      <div class="bh"><span class="bt" data-mh-role="stage">5　输出与检验</span></div>
+      <div class="bb"><div class="g2">
+        <div class="n" data-mh-node="true" data-mh-role="output" data-mh-row="5"><span class="k">调控方案</span>购电与充放电时序、紧急购电时段</div>
+        <div class="n sup" data-mh-node="true" data-mh-role="validation" data-mh-row="5"><span class="k">样本外检验</span>二至十二月成本与紧急购电量</div>
+      </div></div>
+    </div>
+
+  </div>
+</div>
+</body></html>
