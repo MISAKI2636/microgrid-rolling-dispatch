@@ -1,3 +1,5 @@
+# Rolling Dispatch for Microgrid Power Purchases and Battery Storage
+In this team project on how updated solar forecasts affect microgrid costs, I contributed to modeling discussions and was primarily responsible for the paper and figures.
 # 微网储能与滚动购电调度
 
 **2026 年全国大学生数学建模竞赛 C 题 · 团队项目**
