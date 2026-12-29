@@ -1,12 +1,11 @@
-# Rolling Dispatch for Microgrid Power Purchases and Battery Storage
-In this team project on how updated solar forecasts affect microgrid costs, I contributed to modeling discussions and was primarily responsible for the paper and figures.
 # 微网储能与滚动购电调度
 
-**2026 年全国大学生数学建模竞赛 C 题 · 团队项目**
+> **团队项目**　2026 年全国大学生数学建模竞赛 C 题。研究预报更新后如何调整购电与储能计划。<br>
+> **方法**　将一天划分为 144 个十分钟时段，按最新预报和实测储电量滚动求解线性规划。<br>
+> **仿真结果**　334 天留出期内，四节点方案相对零点方案的合计费用降低 5.21%，紧急购电量下降 86.87%。<br>
+> **我的贡献**　参与建模讨论，主要负责论文与图表。
 
-如果中午更新的光伏预报低于预期，应该立即多买电，还是先用储能补足缺口？我们把一天拆成 144 个十分钟时段，以零点购电计划为基准，研究日内更新预报和储电状态能为微网节省多少费用。我参与建模讨论，主要负责论文与图表。
-
-## 日内多做三次调整，结果怎样？
+## 不同调整次数的费用与紧急购电量
 
 在团队当时的 **334 天留出期仿真**中，四节点方案相对仅在零点决策的方案，合计费用降低 **5.21%**，紧急购电量下降 **86.87%**。调整费用已计入总费用。
 
