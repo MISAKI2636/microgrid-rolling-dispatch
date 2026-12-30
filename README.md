@@ -1,14 +1,14 @@
 # 微网储能调度 · 光伏预报更新与滚动优化
 
-**中文摘要**　微网在零点制订购电计划，每次光伏预报更新后，根据实测储电量重算剩余时段的购电和充放电计划。在 334 天留出期仿真中，四节点方案较零点基线节省 **73.16 万元**，总费用下降 **5.21%**，紧急购电量下降 **86.87%**。
-
-**Abstract**　A rolling linear program revises grid purchases and battery schedules as new solar forecasts arrive. Each update starts from the measured battery charge. In a 334-day holdout simulation, the schedule with four decision times reduced total costs by 5.21% and emergency grid purchases by 86.87% relative to the midnight-only baseline.
+微网在零点制订购电计划，每次光伏预报更新后，根据实测储电量重算剩余时段的购电和充放电计划。在 334 天留出期仿真中，四节点方案较零点基线节省 **73.16 万元**，总费用下降 **5.21%**，紧急购电量下降 **86.87%**。
 
 **个人工作**　2026 年全国大学生数学建模竞赛 C 题团队项目。我参与建模讨论，主要负责论文与图表。
 
-[调度时序图](diagrams/editable/figure-16-editable.svg) · [费用原表](docs/TABLE_voi.tex) · [滚动求解代码](code/rollout.py#L81-L137) · [制图脚本](figures)
+[团队论文 PDF](docs/paper/team-paper.pdf) · [结果与原表](docs/results/README.md) · [调度时序图](diagrams/editable/figure-16-editable.svg) · [费用原表](docs/TABLE_voi.tex) · [滚动求解代码](code/rollout.py#L81-L137) · [制图脚本](figures)
 
 ## 实验结果 · 购电费用与紧急补购
+
+论文第 21 页表 10、第 22 页图 19（物理页与印刷页一致）支持下图；[计算口径与代码对应](docs/results/README.md)。
 
 ![四组更新时刻的节省费用与紧急购电量。四节点方案节省 73.16 万元，紧急购电量从 20.55 万 kWh 降至 2.70 万 kWh。](docs/figures/dispatch-costs.png)
 
