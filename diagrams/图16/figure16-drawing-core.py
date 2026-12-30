@@ -13,7 +13,7 @@ C = dict(blue='#244B78', teal='#16867D', orange='#CD7738', ink='#26384C',
 FONT = 'Microsoft YaHei'
 MATH = 'Cambria'
 svg = []
-mx = ET.Element('mxfile', host='app.diagrams.net', agent='Codex', version='26.0.0')
+mx = ET.Element('mxfile', host='app.diagrams.net',, version='26.0.0')
 diagram = ET.SubElement(mx, 'diagram', id='rolling-purchase-overview', name='日内滚动购电优化')
 model = ET.SubElement(diagram, 'mxGraphModel', dx=str(W), dy=str(H), grid='0', gridSize='10',
                       guides='1', tooltips='1', connect='1', arrows='1', fold='1', page='1',

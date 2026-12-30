@@ -512,7 +512,7 @@ def second():
 if __name__=='__main__':
     figs=[first(),second()]
     audit=[f.save() for f in figs]
-    combined=ET.Element('mxfile',host='app.diagrams.net',agent='Codex',version='26.0.0')
+    combined=ET.Element('mxfile',host='app.diagrams.net',version='26.0.0')
     for f in figs: combined.append(copy.deepcopy(f.diagram))
     ET.indent(combined)
     ET.ElementTree(combined).write(OUT/'two-figures-editable.drawio',encoding='utf-8',xml_declaration=True)

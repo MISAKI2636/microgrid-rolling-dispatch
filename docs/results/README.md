@@ -27,4 +27,4 @@
 
 从仓库根目录运行 `python figures/rebuild_portfolio.py`，直接解析 `docs/TABLE_voi.tex`，生成 [TSV](dispatch-summary.tsv) 和费用图。依赖 Matplotlib。`python examples/four_period.py` 使用 NumPy、SciPy 验证四时段合成例中的购电修正，不替代全年实验。
 
-论文副本获团队授权，保留完整正文、附录和 AI 使用声明；[版本来源](../paper/README.md)。
+论文副本随项目保存，保留完整正文与附录。
